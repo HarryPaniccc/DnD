@@ -6,7 +6,7 @@
       {
         "id": "ad403f483996d6ec",
         "type": "tabs",
-        "dimension": 45.94405594405595,
+        "dimension": 45.94405594405593,
         "children": [
           {
             "id": "770d2990c53200d2",
@@ -144,7 +144,7 @@
       {
         "id": "368ab846bd50eca3",
         "type": "tabs",
-        "dimension": 54.05594405594406,
+        "dimension": 54.05594405594407,
         "children": [
           {
             "id": "d5f63b779aa24524",
@@ -246,19 +246,8 @@
               "icon": "lucide-file",
               "title": "Theme Testing"
             }
-          },
-          {
-            "id": "5cd2806c74966ace",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
-            }
           }
-        ],
-        "currentTab": 7
+        ]
       }
     ],
     "direction": "vertical"
@@ -335,7 +324,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 414.5
+    "width": 414.5,
+    "collapsed": true
   },
   "right": {
     "id": "ea35a9a317969db7",
@@ -473,17 +463,18 @@
       "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "5cd2806c74966ace",
+  "active": "d5f63b779aa24524",
   "lastOpenFiles": [
-    "Crowning Wilderness Hexcrawl Map Notes.md",
-    "Crowning Wilderness Hexcrawl Player Handout.md",
     "Attachments/~$owning Wilderness Hexcrawl Player Handout.docx",
+    "Crowning Wilderness Hexcrawl Map Notes.md",
+    "Attachments/Crowning Wilderness Hexcrawl Player Handout.pdf",
+    "Administration and Other Notes/Theme Testing.md",
+    "Crowning Wilderness Hexcrawl Player Handout.md",
     "Attachments/Crowning Wilderness Hexcrawl Player Handout.docx",
     "Session Notes/Vanguard/Session 999 - Dragon Hunting.md",
     "World of Helodaria/Runite Man.md",
     "Sunblight Stronghold Layout.canvas",
     "World of Helodaria/Isilme Vanariel.md",
-    "Administration and Other Notes/Theme Testing.md",
     "Nethendell Valley Map Notes.md",
     "Sunblight Stronghold.md",
     "Templates/Item template.md",
@@ -520,7 +511,6 @@
     "Attachments/WhatsApp Image 2026-07-08 at 10.29.52 PM.jpeg",
     "Attachments/Worldographer/Ruina-autosave-tmp.wxx",
     "Attachments/Worldographer/Ruina-tmp.wxx",
-    "Attachments/Worldographer/Untitled.pdf",
     "Untitled 1.canvas",
     "Ceaseless Arc Planning.canvas",
     "Ceaseless Arc.canvas"
