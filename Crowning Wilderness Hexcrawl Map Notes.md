@@ -3,7 +3,7 @@ tags:
   - Map_Notes
 ---
 > During [[Session 999 - Dragon Hunting]], the [[Vanguard]] hunt [[Runite Man]] through the [[Crowning Wilderness]]. This is the document used as a note for the map provided.
-> For the player handout, see [[Crowning Wilderness Hexcrawl Player Handout]]
+> For the player handout, see [[Crowning Wilderness Hexcrawl Player Handout.pdf]]
 
 # Overland Travel
 Travel pace is defined as 3 miles per hour with one more or one less mile per hour if the group is going fast or slow respectively. The following is used to adapt the rates:
@@ -111,6 +111,10 @@ A refuge for the people of [[Vorelheim]] when they go hunting into the wildernes
 
 
 #### 2 3 | Druidic Shrine
+>[!infobox| right]
+> # The Druidic Shrine's Primary Idol
+>![[Pasted image 20261002214355.png|200]]
+
 **Wooded Hills**
 A totem shrine maintained by the villages of the area to maintain the favour of the druids. There are offerings of:
 
@@ -120,7 +124,6 @@ A totem shrine maintained by the villages of the area to maintain the favour of 
 - A wreath of juniper
 - Elder tree wood
 
-![[Pasted image 20261002214355.png|200]]
 
 
 

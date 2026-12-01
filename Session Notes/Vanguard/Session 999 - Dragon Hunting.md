@@ -27,8 +27,9 @@
 ## Todo list
 - Finish exploration of the lower ends of the [[Crowning Wilderness]] and discover what happened to the [[Runite Man]]
 	- [x] Tiny Hexcrawl (6 x 4)
-	- [ ] A4 Handout
-	- [ ] Isilme thirst problem - [[Shard of Primordial Hunger]]
+	- [x] A4 Handout
+	- [ ] Finish map and unique terrain features
+	- [x] Isilme thirst problem - [[Shard of Primordial Hunger]]
 	- [ ] Shades of the [[Einherjar]] following Caede
 	- [ ] Werewolves drawn by the Shard of hunger
 	- [ ] Sidequest - slay the swamp witch
@@ -59,6 +60,7 @@
 - In the battle, many [[Einherjar]] fell and the Valkuur were unable to return their souls to the Raven Queen. Over the years, their spirits returned to wander the [[Ethereal Plane]] of the area in the forest.
 
 
+
 ## [[Shard of Primordial Hunger]]
 > The effects of the shard of primordial hunger echo through the group, most potantly effecting [[Isilme Vanariel|Isilme]].
 
@@ -70,6 +72,12 @@
 **Isilme**
 Due to Isilme's dhampirism, some of the effects of the Shard pray on her automatically.
 - Every morning she must make a WIS 14 saving throw, or feel **blood starved** (as from her hunger rulings). Drinking from someone brings the hunger 
+
+
+
+## Slay the Swampwitch
+The druids of the surrounding area would like to expunge the swampwitch from her hut in the boglands. Kill her, and they will tell the group where the [[Runite Man]] went.
+
 
 
 
@@ -86,8 +94,8 @@ Due to Isilme's dhampirism, some of the effects of the Shard pray on her automat
 
 
 
-# Bridging Monologue
-> Between the search for the runite man and the assembly of people to go
+# Bridging Downtime
+> Between the search for the runite man and the assembly of people to go on the hunting 
 
 
 
