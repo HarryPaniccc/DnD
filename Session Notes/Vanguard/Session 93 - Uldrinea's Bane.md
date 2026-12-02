@@ -1,5 +1,5 @@
 **Previous Session:** [[Session 92 - The Temple of Elemental Evil (Rylai Level 15)]]
-**Subsequent Session:** [[Session 999 - Dragon Hunting]]
+**Subsequent Session:** [[Session 95 - The Wilderness Becons]]
 >**Note**: This session encompasses the online gameplay in addition to the live session.
 
 ## Post Mortem

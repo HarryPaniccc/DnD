@@ -2,7 +2,7 @@
 tags:
   - Map_Notes
 ---
-> During [[Session 999 - Dragon Hunting]], the [[Vanguard]] hunt [[Runite Man]] through the [[Crowning Wilderness]]. This is the document used as a note for the map provided.
+> During [[Session 95 - The Wilderness Becons]], the [[Vanguard]] hunt [[Runite Man]] through the [[Crowning Wilderness]]. This is the document used as a note for the map provided.
 > For the player handout, see [[Crowning Wilderness Hexcrawl Player Handout.pdf]]
 
 # Overland Travel
@@ -81,7 +81,7 @@ Encounter range: 2D10 x 10 feet
 ## Dangerous Terrain
 ## Valuable Terrain
 
-|     |                  |
+| 1D4 | Terrain          |
 | --- | ---------------- |
 | 1   | Monster Carcasse |
 | 2   | Shrine           |
@@ -92,6 +92,13 @@ Encounter range: 2D10 x 10 feet
 
 
 # Hex Key
+
+#### 0 3 | Lake of Esira
+**Wooded Valley**
+The valley opens slightly here. The heights of the mountains collect here in a lake in the northeast sector. On the east most shores there is the corpse of a Bullette slain by the [[Runite Man]]. The train heads towards the marauder camp.
+- Visible ship mast from just into the frigid water. Sahuagin den
+- Sahuagin blademaster + 
+
 #### 0 4 | [[Vorelheim]]
 **Wooded Hils**
 Kirin's small hunting and herdsman village is situated at the top of a rise here. A small stream flows through it from the mountain, leading to a larger lake further north.
@@ -132,11 +139,17 @@ A totem shrine maintained by the villages of the area to maintain the favour of 
 A ruined dwarf mead hall constructed from the wood of the surrounding forest lies partially buried in the bog. Holes in the ceiling and snow piled up inside in one of the vast corners. A great fireplace exists in the centre and there are unfathomably old casks of ale to be found. The grounds are haunted by dwarven ghosts and stalked by werewolves.
 
 
+#### 3 3 | Troll Bridge
+**Wooded Hills**
+Along the path reaching from 2 3 towards 3 2 there is a precarious ravine that is crossed by a wooden bridge. A troll lives beneath it.
+
+
+
 
 #### 4 1 | Stone Circle - End of the Line
 **Heavy Dark Woods**
 *This is where the [[Runite Man]] trail disappears.*
-A large circle of stones on a dip in the land - like an inverted hill. There are carvings and runes along the stones that can be deciphered into high level spells.
+A large circle of stones on a dip in the land - like an inverted hill. There are carvings and runes along the largest stones that can be deciphered into high level spells.
 
 ###### Runes on stones
 - The writings and arcane diagrams are indecipherable in the moment. Complex instructions require detailed time deciphering.
@@ -144,7 +157,8 @@ A large circle of stones on a dip in the land - like an inverted hill. There are
 - Spells are
 	- Teleport
 	- Firestorm
-	- 
+	- Divine Word
+	- Control Weather
 
 
 #### 4 2 | Nosferatu Crypt

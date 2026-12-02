@@ -189,7 +189,7 @@ The axe has accidentally absorbed a hellish soul that was being used during the 
 - [[Session 91.5 - Hammer to Anvil (Online)]]
 - [[Session 91 - Steinwalde]]
 
-#### [[Sunblight Stronghold]] for [[Session 999 - Dragon Hunting]]
+#### [[Sunblight Stronghold]] for [[Session 95 - The Wilderness Becons]]
 White dragon lair has what he needs.
 
 ### Defences and Staff of [[Trayfort Keep]]
