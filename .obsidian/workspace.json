@@ -233,7 +233,8 @@
               "title": "Theme Testing"
             }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -449,15 +450,15 @@
       "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "d5f63b779aa24524",
+  "active": "5e7908ff66520c44",
   "lastOpenFiles": [
-    "Attachments/Worldographer/Crowning Wilderness Runite Man Hexcrawl-tmp.wxx",
+    "World of Helodaria/Isilme Vanariel.md",
     "Crowning Wilderness Hexcrawl Map Notes.md",
+    "Attachments/Worldographer/Crowning Wilderness Runite Man Hexcrawl-tmp.wxx",
     "Session Notes/Eclipse/Session 8 - Trembling Earth.md",
     "Session Notes/Eclipse/Session 7 - A Den of Chitin.md",
     "Sunblight Stronghold.md",
     "Nethendell Valley Map Notes.md",
-    "World of Helodaria/Isilme Vanariel.md",
     "Administration and Other Notes/Theme Testing.md",
     "Session Notes/Vanguard/Session 95 - The Wilderness Becons.md",
     "Session Notes/Vanguard/Vanguard Campaign Journal.md",
