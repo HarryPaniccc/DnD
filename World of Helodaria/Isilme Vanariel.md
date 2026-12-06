@@ -85,6 +85,7 @@ At the end of each day, if Isilme has not consumed blood that day, her level of 
   While Isilme is blood starved, she cannot concentrate on spells, and is easily insulted.*
 
 
+
 #### Happiness and Satiation
 After drinking the blood of a humanoid Isilme causes the humanoid to become *bloodless*, reducing their attack rolls, ability checks, and saving throws by -1. Isilme becomes *happy* for 24 hours, gaining a +1 to attack rolls, ability checks, and saving throws. Both of these effects end at the end of a long rest.
 

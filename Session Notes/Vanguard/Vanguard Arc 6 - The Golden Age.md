@@ -254,7 +254,7 @@ Isilme wants to rekindle her relationship with her mother. Minra is now the cons
 - [ ] Practice blade singing
 	- [x] Level 2
 	- [x] Level 6
-	- [ ] Level 10
+	- [x] Level 10
 	- [ ] Level 14
 
 ### Dreams | [[Heart of the Abyss]] visions and knowledge gained

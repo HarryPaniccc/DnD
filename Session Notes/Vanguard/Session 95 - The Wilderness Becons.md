@@ -1,10 +1,16 @@
 **Previous Session:** [[Session 91.5 - Hammer to Anvil (Online)]]
 **Subsequent Session:** 
 ## Post Mortem
+**Dulussahn 28th**
+- 
+
+**Dulussahn 29th**
+- 
 
 
 ## Introduction
 > So we will find our dreams fade in time, and in time our dreams leave us blind. By moonlight and starlight those shadows led me astray. Take comfort in darkness, and hide away from the light
+
 
 ## Recap
 **Much has happened** these past months, too much to tell now, but here is what is most important.
@@ -28,7 +34,7 @@
 - Finish exploration of the lower ends of the [[Crowning Wilderness]] and discover what happened to the [[Runite Man]]
 	- [x] Tiny Hexcrawl (6 x 4)
 	- [x] A4 Handout
-	- [ ] Finish map and unique terrain features
+	- [x] Finish map and unique terrain features
 	- [x] Isilme thirst problem - [[Shard of Primordial Hunger]]
 	- [ ] Shades of the [[Einherjar]] following Caede
 	- [ ] Werewolves drawn by the Shard of hunger
@@ -77,7 +83,6 @@ Due to Isilme's dhampirism, some of the effects of the Shard pray on her automat
 
 ## Slay the Swampwitch
 The druids of the surrounding area would like to expunge the swampwitch from her hut in the boglands. Kill her, and they will tell the group where the [[Runite Man]] went.
-
 
 
 

@@ -6,6 +6,7 @@ This is the first of a series of notes that are used to tabulate and describe in
 
 # Overland Travel
 Travel pace is defined as 3 miles per hour with one more or one less mile per hour if the group is going fast or slow respectively. The following is used to adapt:
+
 ## Travel Pace
 As a baseline, pace is calculated as follows:
 - **Normal**: A normal travel pace is assumed for terrain types that do not greatly impeded the speeds of the characters, such as meadows, light forests, and light hills. One hex can be traversed in two hours.
