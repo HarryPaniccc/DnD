@@ -153,7 +153,7 @@
               "type": "markdown",
               "state": {
                 "file": "Crowning Wilderness Hexcrawl Map Notes.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -233,8 +233,7 @@
               "title": "Theme Testing"
             }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "vertical"
@@ -291,28 +290,13 @@
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
-          },
-          {
-            "id": "53f23441ad921b38",
-            "type": "leaf",
-            "state": {
-              "type": "webviewer",
-              "state": {
-                "url": "https://2014.5e.tools/quickreference.html#bookref-quick,2,lifting%20and%20carrying",
-                "title": "Playing the Game - Quick Reference - 5etools",
-                "mode": "webview"
-              },
-              "icon": "globe-2",
-              "title": "Playing the Game - Quick Reference - 5etools"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
-    "width": 414.5,
-    "collapsed": true
+    "width": 463.5
   },
   "right": {
     "id": "ea35a9a317969db7",
@@ -450,17 +434,17 @@
       "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "5e7908ff66520c44",
+  "active": "990cb2f371a0b860",
   "lastOpenFiles": [
-    "World of Helodaria/Isilme Vanariel.md",
     "Crowning Wilderness Hexcrawl Map Notes.md",
+    "Sunblight Stronghold.md",
+    "Session Notes/Vanguard/Session 95 - The Wilderness Becons.md",
+    "Administration and Other Notes/Theme Testing.md",
+    "World of Helodaria/Isilme Vanariel.md",
     "Attachments/Worldographer/Crowning Wilderness Runite Man Hexcrawl-tmp.wxx",
     "Session Notes/Eclipse/Session 8 - Trembling Earth.md",
     "Session Notes/Eclipse/Session 7 - A Den of Chitin.md",
-    "Sunblight Stronghold.md",
     "Nethendell Valley Map Notes.md",
-    "Administration and Other Notes/Theme Testing.md",
-    "Session Notes/Vanguard/Session 95 - The Wilderness Becons.md",
     "Session Notes/Vanguard/Vanguard Campaign Journal.md",
     "Session Notes/Vanguard/Vanguard Arc 6 - The Golden Age.md",
     "Attachments/Crowning Wilderness Hexcrawl Player Handout.pdf",

@@ -8,7 +8,6 @@ tags:
 # Overland Travel
 Travel pace is defined as 3 miles per hour with one more or one less mile per hour if the group is going fast or slow respectively. The following is used to adapt the rates:
 
-1. Roll weather
 
 ## Travel Pace
 As a baseline, pace is calculated as follows:
@@ -26,8 +25,6 @@ The primary cost to moving through a set of terrain includes things like the pre
 - **Weather**: Bad weather slows you by a quarter.
 
 
-## Actions
-One can spend time searching through a hex but rolls another random encounter.
 
 
 # Random Encounters
@@ -39,15 +36,22 @@ Compared to the other one this should be limited and small
 
 | (1D20)               | Wooded Hills | Boglands | Dark Forest |
 | -------------------- | ------------ | -------- | ----------- |
-| Column Shift, Reroll | 1            | 1        | -           |
-| No Encounter         | 2 - 9        | 2 - 8    | 1 - 6       |
-| Civilised Encounter  | 10 - 12      | 9 - 10   | 7 - 10      |
-| Monster Encounter    | 13 - 15      | 10 - 15  | 11 - 17     |
-| Dangerous Terrain    | 16 - 18      | 16 - 19  | 18          |
-| Valuable Terrain     | 19           | -        | 19          |
-| Unique Terrain       | 20           | 20       | 20          |
+| Column Shift, Reroll |              |          |             |
+| No Encounter         |              |          |             |
+| Civilised Encounter  |              |          |             |
+| Monster Encounter    |              |          |             |
+| Dangerous Terrain    |              |          |             |
+| Valuable Terrain     |              |          |             |
+| Unique Terrain       |              |          |             |
 
 ## Civilised Encounters
+### Wooded Hills
+
+### Boglands
+
+### Dark Forest
+- Druid siting/tracking
+
 
 ## Monster Encounter
 Roll on encounter distance, then roll on what they got.
@@ -79,17 +83,19 @@ Encounter range: 2D10 x 10 feet
 | 3   | Einherjar Dissenters |
 | 4   | Deathwolf            |
 ## Dangerous Terrain
+
+
 ## Valuable Terrain
 
-| 1D4 | Terrain          |
-| --- | ---------------- |
-| 1   | Monster Carcasse |
-| 2   | Shrine           |
-| 3   | Shortcut         |
-| 4   | Useful Herbs     |
+| 1D4 | Terrain                            |
+| --- | ---------------------------------- |
+| 1   | Monster Carcasse                   |
+| 2   | Shrine                             |
+| 3   | Shortcut                           |
+| 4   | Useful Herbs (Boat if in boglands) |
 
 ## Unique Terrain
-
+> The group stumbles upon the keyed location for that hex
 
 # Hex Key
 
@@ -178,6 +184,12 @@ A death wolf uses the area as its lair.
 ###### Loot
 - Ornate, partially fossilized, holy beads of lathander, kept in a cushioned wooden lockbox, which has been ravaged by the ages. The beads give buffs vs vampires or smth. 3 sets. Worth 300Gp each. Also count as [[Necklace of Prayer Beads]] of Smiting.
 - Diamonds in small metal bowls of sand, each worth 100 gp, one per coffin.
+
+#### 4 3 | Swampwitch Hut
+**Boglands**
+This region of boglands is more water than land. 
+
+- 
 
 
 #### 4 4 | Ashen Legion Outpost
