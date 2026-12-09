@@ -1,11 +1,21 @@
-**Previous Session:** [[Session 91.5 - Hammer to Anvil (Online)]]
-**Subsequent Session:** 
+**Previous Session:** [[Session 86 - The Synod of Elevation]]
+**Subsequent Session:** [[Session 999 - Continuing the Search]]
+
 ## Post Mortem
 **Dulussahn 28th**
-- 
+- The group reunites using teleportation magic and continues following Kanan's instincts east.
+- Isilme's hunger begins to gnaw at her as the [[Shard of Primordial Hunger]] effects her more heavily than everyone else.
+- A bulette attacks the party and they defeat it, [[Rylai Sweetsong|Rylai]] landing many powerful spells
+- Isilme's fear of water also shows up
+- After following into the boglands, the group come across an effigy to the swampwitch
+- Kanan grim psychometries the effigy and sees a vision of [[Caede]] and [[Sigrun]] slaying a demonic creature. Kanan destroys the effigy and the group draw the ire of the [[Swampwitch]]
+- Kanan sending stones Caede to investigate the ashen ruins of the effigy.
+- The group find the abandoned mead hall in 3 2 and find the deathwolf's nest, as well as dwarven ghosts.
+- They teleport home to [[Trayfort Keep]] and rest for the evening.
 
 **Dulussahn 29th**
-- 
+- The [[Shard of Primordial Hunger]] begins effecting the group more intensely. Isilme becomes *blood starved*.
+- The group teleports to the *Nosferatu crytp* in 4 2 and are attacked by the monsterous vampires.
 
 
 ## Introduction

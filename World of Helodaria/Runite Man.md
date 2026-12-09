@@ -17,4 +17,4 @@ Its eyes have been replaced with pools of once molten metal.
 
 # Stats
 
-Relentless Juggernaut but modified
+Relentless Juggernaut but modified... somehow?

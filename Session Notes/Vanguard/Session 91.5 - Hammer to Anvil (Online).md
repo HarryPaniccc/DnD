@@ -1,8 +1,8 @@
 **Previous Session:** [[Session 91 - Steinwalde]]
-**Subsequent Session(s):** [[Session 94 - Into Fire]]
+**Subsequent Session(s):** [[Session 94 - Into Fire]], [[Session 92 - The Temple of Elemental Evil (Rylai Level 15)]]
 
 ## Post Mortem
-
+This one was an online session kinda just sorting things out
 
 # Notes
 

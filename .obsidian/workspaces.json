@@ -2797,6 +2797,23 @@
                 }
               },
               {
+                "id": "db3565e67e5f1553",
+                "type": "leaf",
+                "state": {
+                  "type": "canvas",
+                  "state": {
+                    "file": "Sunblight Stronghold Layout.canvas",
+                    "viewState": {
+                      "x": 259.42794363057146,
+                      "y": -105.26878697339788,
+                      "zoom": -0.09972295975885159
+                    }
+                  },
+                  "icon": "lucide-layout-dashboard",
+                  "title": "Sunblight Stronghold Layout"
+                }
+              },
+              {
                 "id": "b30c27cf9035263c",
                 "type": "leaf",
                 "state": {
@@ -2880,7 +2897,8 @@
                   "title": "Dularen"
                 }
               }
-            ]
+            ],
+            "currentTab": 6
           }
         ],
         "direction": "vertical"
@@ -2953,7 +2971,8 @@
           }
         ],
         "direction": "horizontal",
-        "width": 498.5
+        "width": 498.5,
+        "collapsed": true
       },
       "right": {
         "id": "ea35a9a317969db7",
@@ -3132,8 +3151,8 @@
           "workspaces:Manage workspace layouts": false
         }
       },
-      "active": "b6df2faaa5471b38",
-      "mtime": "2026-09-01T18:23:46+02:00"
+      "active": "db3565e67e5f1553",
+      "mtime": "2026-12-07T23:10:16+02:00"
     },
     "Eclipse": {
       "main": {
@@ -4188,7 +4207,7 @@
           {
             "id": "ad403f483996d6ec",
             "type": "tabs",
-            "dimension": 45.94405594405593,
+            "dimension": 47.04749679075738,
             "children": [
               {
                 "id": "770d2990c53200d2",
@@ -4214,7 +4233,7 @@
                   "type": "markdown",
                   "state": {
                     "file": "Session Notes/Vanguard/Vanguard Arc 6 - The Golden Age.md",
-                    "mode": "preview",
+                    "mode": "source",
                     "source": false
                   },
                   "pinned": true,
@@ -4228,12 +4247,12 @@
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Session Notes/Vanguard/Session 95 - The Wilderness Becons.md",
+                    "file": "Session Notes/Vanguard/Session 94 - The Wilderness Becons.md",
                     "mode": "source",
                     "source": false
                   },
                   "icon": "lucide-file",
-                  "title": "Session 95 - The Wilderness Becons"
+                  "title": "Session 94 - The Wilderness Becons"
                 }
               },
               {
@@ -4279,27 +4298,13 @@
                 }
               },
               {
-                "id": "6be24c7ab37cf311",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Statblocks/Adult White Dragon.md",
-                    "mode": "preview",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Adult White Dragon"
-                }
-              },
-              {
                 "id": "a0013ce8152f7688",
                 "type": "leaf",
                 "state": {
                   "type": "markdown",
                   "state": {
                     "file": "World of Helodaria/Ruina.md",
-                    "mode": "source",
+                    "mode": "preview",
                     "source": false
                   },
                   "icon": "lucide-file",
@@ -4326,8 +4331,22 @@
           {
             "id": "368ab846bd50eca3",
             "type": "tabs",
-            "dimension": 54.05594405594407,
+            "dimension": 52.95250320924262,
             "children": [
+              {
+                "id": "fa3950d065840b98",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Session 999 - Continuing the Search.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Session 999 - Continuing the Search"
+                }
+              },
               {
                 "id": "d5f63b779aa24524",
                 "type": "leaf",
@@ -4335,7 +4354,7 @@
                   "type": "markdown",
                   "state": {
                     "file": "Crowning Wilderness Hexcrawl Map Notes.md",
-                    "mode": "preview",
+                    "mode": "source",
                     "source": false
                   },
                   "icon": "lucide-file",
@@ -4371,48 +4390,17 @@
                 }
               },
               {
-                "id": "e0726b928509605e",
+                "id": "27547965a51d52c2",
                 "type": "leaf",
                 "state": {
                   "type": "markdown",
                   "state": {
                     "file": "World of Helodaria/Isilme Vanariel.md",
-                    "mode": "source",
+                    "mode": "preview",
                     "source": false
                   },
                   "icon": "lucide-file",
                   "title": "Isilme Vanariel"
-                }
-              },
-              {
-                "id": "019af20822badb14",
-                "type": "leaf",
-                "state": {
-                  "type": "canvas",
-                  "state": {
-                    "file": "Sunblight Stronghold Layout.canvas",
-                    "viewState": {
-                      "x": 252.48376952989847,
-                      "y": -188.25663079918897,
-                      "zoom": -0.269935448149604
-                    }
-                  },
-                  "icon": "lucide-layout-dashboard",
-                  "title": "Sunblight Stronghold Layout"
-                }
-              },
-              {
-                "id": "5e7908ff66520c44",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Administration and Other Notes/Theme Testing.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Theme Testing"
                 }
               }
             ]
@@ -4474,25 +4462,24 @@
                 }
               },
               {
-                "id": "53f23441ad921b38",
+                "id": "b6db93dc31aea0e0",
                 "type": "leaf",
                 "state": {
                   "type": "webviewer",
                   "state": {
-                    "url": "https://2014.5e.tools/quickreference.html#bookref-quick,2,lifting%20and%20carrying",
-                    "title": "Playing the Game - Quick Reference - 5etools",
+                    "url": "https://2014.5e.tools/bestiary.html#aarakocra_mm",
+                    "title": "Lich - 5etools",
                     "mode": "webview"
                   },
                   "icon": "globe-2",
-                  "title": "Playing the Game - Quick Reference - 5etools"
+                  "title": "Lich - 5etools"
                 }
               }
-            ],
-            "currentTab": 3
+            ]
           }
         ],
         "direction": "horizontal",
-        "width": 414.5,
+        "width": 463.5,
         "collapsed": true
       },
       "right": {
@@ -4571,7 +4558,7 @@
                 "state": {
                   "type": "outline",
                   "state": {
-                    "file": "Session Notes/Vanguard/Session 999 - Dragon Hunting.md",
+                    "file": "Session 999 - Continuing the Search.md",
                     "followCursor": false,
                     "showSearch": false,
                     "searchQuery": ""
@@ -4631,8 +4618,8 @@
           "workspaces:Manage workspace layouts": false
         }
       },
-      "active": "d5f63b779aa24524",
-      "mtime": "2026-12-02T21:37:42+02:00"
+      "active": "fa3950d065840b98",
+      "mtime": "2026-12-07T22:21:30+02:00"
     },
     "Trayfort Strongholds and Followers Mechanics": {
       "main": {
@@ -4904,5 +4891,5 @@
       "mtime": "2026-06-19T09:21:48+02:00"
     }
   },
-  "active": "Trayfort Downtime"
+  "active": "Caede Downtime"
 }

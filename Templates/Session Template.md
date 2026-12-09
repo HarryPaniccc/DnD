@@ -20,6 +20,7 @@ The idea is to Pavlov's dog them into the zone. Choose an arc intro song.
 > The day is the nth of *month*, 813, and you are (bleeding/dying/chilling/eating).
 
 
-# TODO List
+# Planning
+### Todo list
 
 # Section

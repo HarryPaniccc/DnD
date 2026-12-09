@@ -68,6 +68,7 @@ tags:
 - (27th) The group begin to be followed by the shades of the [[Einherjar]] that fought with the [[Valkuur]] in the [[Crowning Wilderness]].
 
 **Week 10 (Dulussahn 28th)**
+- (28th) The group explores the [[Crowning Wilderness]], following the trail of the [[Runite Man]] and drawing the ire of the [[Swampwitch]] that lives there. They stay the evening at [[Trayfort Keep]] and the [[Shard of Primordial Hunger]] starts affecting them.
 
 
 # Things to Remember
@@ -189,7 +190,7 @@ The axe has accidentally absorbed a hellish soul that was being used during the 
 - [[Session 91.5 - Hammer to Anvil (Online)]]
 - [[Session 91 - Steinwalde]]
 
-#### [[Sunblight Stronghold]] for [[Session 95 - The Wilderness Becons]]
+#### [[Sunblight Stronghold]] for [[Session 94 - The Wilderness Becons]]
 White dragon lair has what he needs.
 
 ### Defences and Staff of [[Trayfort Keep]]
