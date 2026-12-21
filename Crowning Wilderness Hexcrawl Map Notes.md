@@ -2,7 +2,7 @@
 tags:
   - Map_Notes
 ---
-> During [[Session 94 - The Wilderness Becons]], the [[Vanguard]] hunt [[Runite Man]] through the [[Crowning Wilderness]]. This is the document used as a note for the map provided.
+> During [[Session 95 - The Wilderness Becons]], the [[Vanguard]] hunt [[Runite Man]] through the [[Crowning Wilderness]]. This is the document used as a note for the map provided.
 > For the player handout, see [[Crowning Wilderness Hexcrawl Player Handout.pdf]]
 
 # Overland Travel
@@ -179,7 +179,7 @@ Werewolves have also dug into the other coffins, but the imprisoned undead withi
 Two nosferatus are trapped withint he structure by a waterfall flowing over the entrance of the crypt. They sit in incredible darkness at the back of the tight room, a ray of sunlight keeping them abay.
 
 ###### Encounter: Death Wolf
-A death wolf uses the area as its lair.
+A death wolf uses the area as its feasting ground.
 
 ###### Loot
 - Ornate, partially fossilized, holy beads of lathander, kept in a cushioned wooden lockbox, which has been ravaged by the ages. The beads give buffs vs vampires or smth. 3 sets. Worth 300Gp each. Also count as [[Necklace of Prayer Beads]] of Smiting.

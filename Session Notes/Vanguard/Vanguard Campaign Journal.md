@@ -8,7 +8,7 @@ I think this should be an arc summary document. Link to arc pages, but have summ
 # Tracking Dashboard
 ## Next Sessions (Working on)
 - **Caede, Kanan** [[Session 91.5 - Hammer to Anvil (Online)]]
-- **Dragon hunt party session/adventure**: [[Session 94 - The Wilderness Becons]]
+- **Dragon hunt party session/adventure**: [[Session 95 - The Wilderness Becons]]
 
 ## Status Tracker
 - Sending Stone Pair 1: [[Kanan Einzbern]] - [[Prince Artorius Sirkon]]
@@ -56,12 +56,13 @@ In the years after the defeat of the [[Vorciln]] and the sealing of [[Athelstan]
 - [[Session 999 - Tournament of Trayfort Hold]] 
 - [[Session 999 - The Trial of Silb Heft]] - Silb solo
 - [[Session 999 - Dragon Hunting]]
-- [[Session 999 - Continuing the Search]]
+- [[Session 999 - Seasons Turning]]
 
 
 #### Past Sessions
 
-- [[Session 94 - The Wilderness Becons]]
+- [[Session 96 - Continuing the Search]]
+- [[Session 95 - The Wilderness Becons]]
 - [[Session 94 - Into Fire]] - Kanan Solo
 - [[Session 93 - Uldrinea's Bane]]
 - [[Session 92 - The Temple of Elemental Evil (Rylai Level 15)]]

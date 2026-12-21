@@ -1,5 +1,5 @@
 **Previous Session:** [[Session 86 - The Synod of Elevation]]
-**Subsequent Session:** [[Session 999 - Continuing the Search]]
+**Subsequent Session:** [[Session 96 - Continuing the Search]]
 
 ## Post Mortem
 **Dulussahn 28th**

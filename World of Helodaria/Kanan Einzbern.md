@@ -1,6 +1,8 @@
 ---
 tags:
   - PC
+aliases:
+  - Kanan
 ---
 >[!infobox|right lp wsm-med]
 >![[Kanan_Casual.png|300]]

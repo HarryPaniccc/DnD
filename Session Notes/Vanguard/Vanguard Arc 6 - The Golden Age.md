@@ -69,6 +69,8 @@ tags:
 
 **Week 10 (Dulussahn 28th)**
 - (28th) The group explores the [[Crowning Wilderness]], following the trail of the [[Runite Man]] and drawing the ire of the [[Swampwitch]] that lives there. They stay the evening at [[Trayfort Keep]] and the [[Shard of Primordial Hunger]] starts affecting them.
+- (29th) The group face and defeaet the deathwolf and nosferatu in the [[Crowning Wilderness]], learn the name [[Eltab]], learn more of the [[Runite Man]]s origin, and have the meeting between [[Sirkons Marilith Lieutenant]] meeting and the [[Runite Man]].
+- 
 
 
 # Things to Remember
@@ -190,7 +192,7 @@ The axe has accidentally absorbed a hellish soul that was being used during the 
 - [[Session 91.5 - Hammer to Anvil (Online)]]
 - [[Session 91 - Steinwalde]]
 
-#### [[Sunblight Stronghold]] for [[Session 94 - The Wilderness Becons]]
+#### [[Sunblight Stronghold]] for [[Session 95 - The Wilderness Becons]]
 White dragon lair has what he needs.
 
 ### Defences and Staff of [[Trayfort Keep]]
