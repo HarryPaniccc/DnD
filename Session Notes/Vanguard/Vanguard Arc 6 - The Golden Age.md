@@ -69,8 +69,11 @@ tags:
 
 **Week 10 (Dulussahn 28th)**
 - (28th) The group explores the [[Crowning Wilderness]], following the trail of the [[Runite Man]] and drawing the ire of the [[Swampwitch]] that lives there. They stay the evening at [[Trayfort Keep]] and the [[Shard of Primordial Hunger]] starts affecting them.
-- (29th) The group face and defeaet the deathwolf and nosferatu in the [[Crowning Wilderness]], learn the name [[Eltab]], learn more of the [[Runite Man]]s origin, and have the meeting between [[Sirkons Marilith Lieutenant]] meeting and the [[Runite Man]].
-- 
+- (29th) The group face and defeaet the deathwolf and nosferatu in the [[Crowning Wilderness]], learn the name [[Eltab]], learn more of the [[Runite Man]]s origin, and have the meeting between [[Sirkons Marilith Lieutenant]] meeting and the [[Runite Man]]. They conclude the hunt.
+- (29th) The Vanguard are officially invited to the year's [[Winters Valley Ball]] at the [[Court of Verdicts]]. Rylai has the [[Rosaries of Prayer]]
+- (30th) [[Kanan Einzbern|Kanan]] prepares to return to [[Steinwalde]]
+
+
 
 
 # Things to Remember
@@ -192,7 +195,7 @@ The axe has accidentally absorbed a hellish soul that was being used during the 
 - [[Session 91.5 - Hammer to Anvil (Online)]]
 - [[Session 91 - Steinwalde]]
 
-#### [[Sunblight Stronghold]] for [[Session 95 - The Wilderness Becons]]
+#### [[Sunblight Stronghold]] for [[Session 999 - Dragon Hunting]]
 White dragon lair has what he needs.
 
 ### Defences and Staff of [[Trayfort Keep]]
@@ -239,6 +242,16 @@ Rylai shied away from the truth that she believes is likely - that she killed he
 ## [[Isilme Vanariel|Isilme]]
 Isilme is learning to find her place now with her new power, and is paranoid about her grandfather, [[Ulrandir Vanariel|Ulrandir]] returning. She also wishes to build her relationship with her mother, as well as take a leadership role with the defences of [[Trayfort Keep]].
 
+### Research who [[Smudge]] is and visit [[Tevis Einzbern|Tevis]]
+
+
+
+
+### Research [[Uldrinea]]
+
+
+
+
 ### [[Deathwatch]]
 Isilme is bound to serving [[Caede]] through the [[Deathwatch]] as pennance for her [[Dhampir]]ism.
 
@@ -250,6 +263,7 @@ Isilme wants to rekindle her relationship with her mother. Minra is now the cons
 
 
 ### [[Ulrandir Vanariel]]
+Visit Ulrandir in ail
 - [[Session 93 - Uldrinea's Bane]]
 
 
@@ -259,6 +273,11 @@ Isilme wants to rekindle her relationship with her mother. Minra is now the cons
 	- [x] Level 6
 	- [x] Level 10
 	- [ ] Level 14
+
+## Meet with Darius
+
+## Dusk wants a cool shortsword
+
 
 ### Dreams | [[Heart of the Abyss]] visions and knowledge gained
 Dusk peered into a [[Page of Vile Darkness]] from the [[Book of Vile Darkness]], learning [[Dagon]]'s name and hearing the [[Heart of the Abyss]] beat in West.
@@ -277,7 +296,6 @@ But Thay was sundered, and you know that the God Kings returned in a moment know
 The final piece of lore you are certain of, the second piece of lore you earn from this research, and you feel like you may have exhausted the Annals' resources on this matter, that is, without asking Darius Nubide the bastard himself directly, is that the end of the resurgence was marked with the death of Bahamut's Avatar-Child, the allegiance of the Thayan Orthodoxy with the church of the Desseran Apostolate. It is also considered nearly impossible to pin down exactly when Old Ruina was destroyed in this timeline.
 
 
-####
 
 
 # [[Silb Heft|Silb]]

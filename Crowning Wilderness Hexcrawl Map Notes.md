@@ -182,7 +182,7 @@ Two nosferatus are trapped withint he structure by a waterfall flowing over the 
 A death wolf uses the area as its feasting ground.
 
 ###### Loot
-- Ornate, partially fossilized, holy beads of lathander, kept in a cushioned wooden lockbox, which has been ravaged by the ages. The beads give buffs vs vampires or smth. 3 sets. Worth 300Gp each. Also count as [[Necklace of Prayer Beads]] of Smiting.
+- Ornate, partially fossilized, holy beads of lathander, kept in a cushioned wooden lockbox, which has been ravaged by the ages. The beads give buffs vs vampires or smth. 3 sets. Worth 300Gp each. Also count as [[Rosaries of Prayer]] of Smiting.
 - Diamonds in small metal bowls of sand, each worth 100 gp, one per coffin.
 
 #### 4 3 | Swampwitch Hut

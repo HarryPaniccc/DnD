@@ -77,7 +77,8 @@ The druids of the surrounding area would like to expunge the swampwitch from her
 
 
 ### Vision of the Past
-> You trudge through the snow... Around you, the wind screams and your only guide is the pull you feel to this conflux of history. Fate is born ahead. The metal of your form hums with destiny.
+```
+ You trudge through the snow... Around you, the wind screams and your only guide is the pull you feel to this conflux of history. Fate is born ahead. The metal of your form hums with destiny.
 > The moon overhead screams its silver through the black and the clouds. Your path ahead is illuminated by the resonance you see with now, now that your eyes are gone. You ascend the pathway. You know these were once stairs, as you were once weak. But the true nature of everything is to be revealed.
 > At the apex, the trees concede. Snow covers the hard packed ground before you. You stand in a circle of stones, both sacred and forgotten. The words upon them you can read, but you care not for their meaning. This is not why you are here. You are not alone.
 > From the curtain of the storm emerges a figure. A tall woman of powerful frame and lithe form. You may have found her beautiful before your transformation. Her hair is jet black and straight, like oil over and around her shoulders. She wears leather armour, shoulders and parts of her flesh exposed despite the cold. Her eyes are a predators. Her movements serpentine. She carries six swords. Two at each hip, one over each shoulder. Her boots push through the snow towards you.
@@ -98,6 +99,7 @@ The druids of the surrounding area would like to expunge the swampwitch from her
 > RM: "I would speak with your master."
 > She smiles. "Good."
 > One of the standing stones' scripts glow with power. You rip what you need from the stone face. You smile at her as the magic bends to *your* will. You sense her intended destination. You cast *teleport*.
+```
 
 
 

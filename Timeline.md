@@ -3,6 +3,13 @@ tags:
   - Core
   - Lore
 ---
+# Events Leading up to [[Vanguard Campaign Journal|The Legend of the Vanguard]]
+
+| Year(s) | Event |
+| ------- | ----- |
+|         |       |
+
+
 # Campaign One: [[Vanguard Campaign Journal|The Legend of the Vanguard]]
 
 | Year(s)      | Event                                                                                                                   |
@@ -12,3 +19,5 @@ tags:
 | Banahras 813 | [[Lucius]] is slain by the [[Vanguard]]                                                                                 |
 |              |                                                                                                                         |
 |              |                                                                                                                         |
+
+

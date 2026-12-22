@@ -11,6 +11,7 @@ aliases:
 >| - | - |
 >|Class| Blood Hunter (Order of the Lycan), Monk (Way of the Kensei)|
 >|Race| Human (Dhampir)|
+>|Level | 15 (12 3)|
 # Intro
 Kanan Einzbern is a [[Human]] blood hunter-monk born of [[Sirkonos]] and a member of the [[Vanguard]]. He is one of the few remaining [[Einzberns]].
 

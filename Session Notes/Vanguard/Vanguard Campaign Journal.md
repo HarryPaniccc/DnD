@@ -5,17 +5,23 @@ aliases:
   - The Legend of the Vanguard
 ---
 I think this should be an arc summary document. Link to arc pages, but have summaries and links to session notes. I think session notes should each have a summary timeline appended to them **after** the session. Maybe summaries of who is doing what in an arc? Links to the [[Vanguard]].
+
+
 # Tracking Dashboard
 ## Next Sessions (Working on)
 - **Caede, Kanan** [[Session 91.5 - Hammer to Anvil (Online)]]
 - **Dragon hunt party session/adventure**: [[Session 95 - The Wilderness Becons]]
+
 
 ## Status Tracker
 - Sending Stone Pair 1: [[Kanan Einzbern]] - [[Prince Artorius Sirkon]]
 - Sending Stone Pair 2: [[Caede]] - [[Kanan Einzbern]]
 - [[Helm of Teleportation]]: [[Caede]]
 
+
 ## Active Threads and Goals
+- [[Dusk]] wants to speak with [[Darius Nubide]]
+- And Dusk wants a cool shortsword
 - [[Tevis Einzbern]] is rebuilding the [[Einzberns]]
 - [[Isilme Vanariel]]'s Dhampirism consequences
 - Forge [[Nightfall, the Hand that Feeds]]
@@ -44,8 +50,12 @@ I think this should be an arc summary document. Link to arc pages, but have summ
 ## Threads to Introduce
 
 
+
+
 # [[Vanguard Arc 7 - Unnamed|Arc 7: Unnamed]]
 Things begin to take root. The heart beats once again.
+
+
 
 
 # [[Vanguard Arc 6 - The Golden Age|Arc 6: The Golden Age]]
