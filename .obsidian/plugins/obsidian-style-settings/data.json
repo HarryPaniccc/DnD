@@ -49,7 +49,7 @@
   "ITS@@drwn": false,
   "ITS@@nord": false,
   "ITS@@mini": false,
-  "ITS@@notion": true,
+  "ITS@@notion": false,
   "ITS@@radius-s": 0,
   "ITS@@scrollbar-width": 10,
   "ITS@@ITS-folder-arrows": "folder-arrow-display",
@@ -95,5 +95,5 @@
   "ITS@@check-color": true,
   "ITS@@check-text": false,
   "ITS@@tag-text": false,
-  "ITS@@select": "none"
+  "ITS@@select": "pathfinder-remaster"
 }

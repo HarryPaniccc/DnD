@@ -154,7 +154,7 @@
               "type": "markdown",
               "state": {
                 "file": "World of Helodaria/Dularen.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -162,7 +162,7 @@
             }
           }
         ],
-        "currentTab": 10
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -223,19 +223,20 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://2014.5e.tools/spells.html#true%20seeing_phb",
-                "title": "True Seeing - 5etools",
+                "url": "https://2014.5e.tools/book.html#xge,2,downtime%20revisited",
+                "title": "Dungeon Master's Tools - Xanathar's Guide to Everything - 5etools",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "True Seeing - 5etools"
+              "title": "Dungeon Master's Tools - Xanathar's Guide to Everything - 5etools"
             }
           }
-        ]
+        ],
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
-    "width": 381.58203125
+    "width": 558.35546875
   },
   "right": {
     "id": "ea35a9a317969db7",
@@ -298,7 +299,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "World of Helodaria/Dularen.md",
+                "file": "Session Notes/Vanguard/Vanguard Arc 6 - The Golden Age.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -355,40 +356,40 @@
       "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "9e726b919868867d",
+  "active": "ae475d42e120be2e",
   "lastOpenFiles": [
-    "Rosaries of Prayer.md",
-    "Session Notes/Vanguard/Vanguard Arc 6 - The Golden Age.md",
     "Session Notes/Vanguard/Vanguard Campaign Journal.md",
-    "World of Helodaria/Primevals.md",
+    "Session Notes/Vanguard/Vanguard Arc 6 - The Golden Age.md",
+    "World of Helodaria/Dularen.md",
+    "World of Helodaria/Diredahl.md",
+    "World of Helodaria/Uldronos Council.md",
+    "World of Helodaria/Darius Nubide.md",
+    "World of Helodaria/Trayfort Keep.md",
+    "Attachments/Crowning Wilderness Hexcrawl Player Handout.pdf",
+    "World of Helodaria/Helodarian Calendar.md",
+    "Statblocks/Severa Statblock.md",
+    "World of Helodaria/Severa.md",
+    "Session Notes/Vanguard/Vanguard Arc 7 - Unnamed.md",
+    "Timeline.md",
+    "General Notes and Ideas.md",
     "World of Helodaria/Primordials.md",
+    "World of Helodaria/Primevals.md",
+    "Rosaries of Prayer.md",
     "Items/Dagger of Venom.md",
     "Items/Dagger of Acid.md",
-    "Timeline.md",
-    "Session Notes/Vanguard/Vanguard Arc 7 - Unnamed.md",
-    "World of Helodaria/Dularen.md",
     "World of Helodaria/Red Wizards of Thay.md",
     "World of Helodaria/Dusk.md",
     "World of Helodaria/Kanan Einzbern.md",
     "Statblocks/Adult White Dragon.md",
     "Session Notes/Vanguard/Session 91.5 - Hammer to Anvil (Online).md",
-    "Statblocks/Severa Statblock.md",
-    "World of Helodaria/Trayfort Keep.md",
     "Statblocks/Units/(Unit) Trayfort Archers.md",
     "Session Notes/Vanguard/Session 94 - Into Fire.md",
     "Administration and Other Notes/Strongholds and Followers Notes.md",
-    "World of Helodaria/Dragons of Helodaria.md",
-    "World of Helodaria/Ulfric Straven.md",
-    "Sunblight Stronghold.md",
-    "Statblocks/Human Mercenary.md",
     "Sunblight Stronghold Layout.canvas",
-    "World of Helodaria/Ruina.md",
-    "Session Notes/Vanguard/Session 96 - Continuing the Search.md",
     "Untitled",
     "Untitled.base",
     "Attachments/Pasted image 20260121094334.png",
     "Attachments/Worldographer/Crowning Wilderness Runite Man Hexcrawl-tmp.wxx",
-    "Attachments/Crowning Wilderness Hexcrawl Player Handout.pdf",
     "Attachments/~$owning Wilderness Hexcrawl Player Handout.docx",
     "Attachments/Crowning Wilderness Hexcrawl Player Handout.docx",
     "Attachments/Isilme Portrait.png",

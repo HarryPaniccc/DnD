@@ -72,6 +72,9 @@ tags:
 - (29th) The group face and defeaet the deathwolf and nosferatu in the [[Crowning Wilderness]], learn the name [[Eltab]], learn more of the [[Runite Man]]s origin, and have the meeting between [[Sirkons Marilith Lieutenant]] meeting and the [[Runite Man]]. They conclude the hunt.
 - (29th) The Vanguard are officially invited to the year's [[Winters Valley Ball]] at the [[Court of Verdicts]]. Rylai has the [[Rosaries of Prayer]]
 - (30th) [[Kanan Einzbern|Kanan]] prepares to return to [[Steinwalde]]
+- (1st) [[Dusk]] meets with [[Darius Nubide]] and starts carousing with Isilme. [[Zakuul]] reads Dusks thoughts throughout the discussion. He learns of [[Dagon]] but he already understood the nature of what he dealt with.
+
+
 
 
 
@@ -81,6 +84,7 @@ tags:
 ### [[Trayfort Keep]]
 - Per month people need to be paid. Payment of 400 gp sustained until Dulussahn 9th.
 - Cost to repair from Skoldr's efforts is 2gp per day as a skilled hireling for 50 days, as well as the 2 days of unskilled assistance he needed from his father. Total = 200 gp
+
 
 ### Gold at the start of downtime
 I'm not going to track each gold piece but its a good idea to get an idea of funds right now.
