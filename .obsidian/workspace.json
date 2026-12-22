@@ -162,7 +162,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 10
       }
     ],
     "direction": "vertical"
@@ -299,7 +299,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Session Notes/Vanguard/Vanguard Arc 6 - The Golden Age.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -356,11 +355,12 @@
       "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "ae475d42e120be2e",
+  "active": "788f324251493a42",
   "lastOpenFiles": [
+    "World of Helodaria/Dularen.md",
+    "Red Dagger.md",
     "Session Notes/Vanguard/Vanguard Campaign Journal.md",
     "Session Notes/Vanguard/Vanguard Arc 6 - The Golden Age.md",
-    "World of Helodaria/Dularen.md",
     "World of Helodaria/Diredahl.md",
     "World of Helodaria/Uldronos Council.md",
     "World of Helodaria/Darius Nubide.md",
@@ -384,7 +384,6 @@
     "Session Notes/Vanguard/Session 91.5 - Hammer to Anvil (Online).md",
     "Statblocks/Units/(Unit) Trayfort Archers.md",
     "Session Notes/Vanguard/Session 94 - Into Fire.md",
-    "Administration and Other Notes/Strongholds and Followers Notes.md",
     "Sunblight Stronghold Layout.canvas",
     "Untitled",
     "Untitled.base",
