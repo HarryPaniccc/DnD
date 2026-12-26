@@ -4,6 +4,7 @@ tags:
 aliases:
   - Sirkon
   - Sikarius Sirkon
+  - Demon King
 ---
 # Description
 ### History

@@ -12,38 +12,14 @@ Trayfort Keep is the home of the [[Vanguard]] located in the [[Ruina]], in the O
 
 ### Other Staff
 
-- 2 Cooks - 1gp per day or 30 gp per month
-- 5 Servants - 2sp per day or 6gp per month
+- 2 Cooks
+- 6 Servants
+- 10 Archers
 
 ### Treasury:
-Need to track the amount of mxoney Ulfric has and who has been paid for when.
+> This section contains the list of all expenses that the keep undergoes per month.
+ 
 Skye is managing the treasury
-
-|     | **Balance** | **Treasury** |
-| --- | ----------- | ------------ |
-|     |             |              |
-
-### Todo
-Ulfric is looking for a small contingent of guards, 6 servants, and two cooks.
-
-400 gp / month = 14 gp per day to spend
-Guard wages are like what 6gp per month = 2 sp per day?, round up maybe to incentivise the first group making like 9gp per month = 3sp per day
-
-A dozen guards = 108 gp per month for the unit
-Servants get 2sp per day = 6gp per month
-Cooks = 5sp per day = 15gp per month
-
-Arming them with remainder of the month's finances
-
-Liam's Numbers:
-Guards = 1gp per day = 30gp per month per guard = 300gp per month (10 guards)
-Cooks = 1gp per day = 30gp per month per cook = 60gp per month (2 cooks)
-Servants = 5sp per day = 6gp per month per servant = 30gp per month (5 servants)
-
-After talking
-Guards = 15gp per month or 5sp per day
-Cooks = 15gp per month or 5sp per day
-Staff = 6gp per month or 2sp per day
 
 | Station          | Daily Wage | Number in Station | Monthly Cost (30 day month) |
 | ---------------- | ---------- | ----------------- | --------------------------- |

@@ -2,7 +2,7 @@
 	"nodes":[
 		{"id":"4e3bbec9b0be683a","type":"text","text":"# **Courtyard**\n- Duergar guard post\n- Dangerous bridge","x":144,"y":80,"width":228,"height":140,"color":"5"},
 		{"id":"e3fe87b8e7549d58","type":"text","text":"Large Doors","x":185,"y":30,"width":147,"height":50,"color":"3"},
-		{"id":"06898db97beb67af","type":"text","text":"## Antechamber \n","x":133,"y":-48,"width":250,"height":79,"color":"1"},
+		{"id":"06898db97beb67af","type":"text","text":"## Antechamber ","x":133,"y":-48,"width":250,"height":79,"color":"1"},
 		{"id":"378d25a6cffe926c","type":"text","text":"Store room","x":36,"y":-48,"width":97,"height":63,"color":"5"},
 		{"id":"d1198129e7482148","type":"text","text":"Shitter","x":-57,"y":-30,"width":93,"height":60,"color":"5"},
 		{"id":"d5163edb6af99889","type":"text","text":"This is outside the dungeon I think","x":133,"y":357,"width":250,"height":60},
@@ -11,7 +11,7 @@
 		{"id":"a8996136a3c70583","type":"text","text":"### Barracks\n- Some off duties","x":464,"y":-75,"width":203,"height":117,"color":"1"},
 		{"id":"07083236e897a815","type":"text","text":"### Guard Post\n- Beware alarm","x":10,"y":15,"width":134,"height":135,"color":"1"},
 		{"id":"b6961e1265125f28","type":"text","text":"Collapsed Battlement. Treacherous!","x":370,"y":42,"width":148,"height":108,"color":"5"},
-		{"id":"21899a361c199cc9","type":"text","text":"# Main Hall\n- Duergar patrols and living space\n- Warlords\n","x":144,"y":-235,"width":239,"height":187,"color":"1"},
+		{"id":"21899a361c199cc9","type":"text","text":"# Main Hall\n- Duergar patrols and living space branch from this square room\n- Warlords\n","x":144,"y":-235,"width":239,"height":187,"color":"1"},
 		{"id":"7218a87e4c323d41","type":"text","text":"Locked doors to unexplored","x":402,"y":-201,"width":265,"height":60,"color":"3"},
 		{"id":"582f24ea44a3bdc7","type":"text","text":"Armoury","x":464,"y":-141,"width":122,"height":66,"color":"5"},
 		{"id":"4ac6db3ece166316","type":"text","text":"Locked doors to unexplored","x":586,"y":-141,"width":149,"height":66,"color":"3"},
@@ -22,7 +22,7 @@
 		{"id":"826039394d9d2cf3","type":"text","text":"Antechamber","x":43,"y":-335,"width":84,"height":89,"color":"2"},
 		{"id":"3a98a2fc8f443fae","type":"text","text":"Leads to Black ice caverns","x":-146,"y":-629,"width":250,"height":159,"color":"2"},
 		{"id":"d9b99dfa47f4e06e","type":"text","text":"Entrance to crypt (partially explored)","x":-221,"y":-425,"width":122,"height":104,"color":"4"},
-		{"id":"f3787a3e4fda9af5","x":275,"y":-661,"width":325,"height":275,"color":"#ffffff","type":"text","text":"Mine area"},
+		{"id":"f3787a3e4fda9af5","type":"text","text":"Mine area","x":275,"y":-661,"width":325,"height":275,"color":"#000000"},
 		{"id":"6ce49dbc8a6d5217","type":"text","text":"# Large Collapsed Space\nConnection Section of central cluster. \nWorking undead and slaves","x":127,"y":-470,"width":276,"height":235,"color":"6"},
 		{"id":"ea9d6fd5362915b0","type":"text","text":"Entrance to crypt","x":586,"y":-568,"width":123,"height":90,"color":"4"}
 	],

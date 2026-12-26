@@ -1,7 +1,6 @@
 **Previous Session:** [[Session 83 - Through the Sirkonian Countryside (Start of Arc)]]
 **Subsequent Session:** [[Session 85 - Estravian Brigands]]
 ## Post Mortem
----
 **Antumbrahn 12th**
 - [[Kanan Einzbern]] and [[Rudolph van Richten]] overhear rumours about [[Lord Malgus Kraber]] and [[Rokbaur Castle]] while staying at a roadside inn on their way to [[Strahldale]].
 

@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "ad403f483996d6ec",
+        "id": "745e293b6b6b2d1a",
         "type": "tabs",
         "children": [
           {
-            "id": "0f3ee23846ab1eb0",
+            "id": "26d92740de2926fa",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,63 +22,7 @@
             }
           },
           {
-            "id": "ae475d42e120be2e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Session Notes/Vanguard/Vanguard Arc 6 - The Golden Age.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Vanguard Arc 6 - The Golden Age"
-            }
-          },
-          {
-            "id": "85502860378e5ee7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "World of Helodaria/Primevals.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Primevals"
-            }
-          },
-          {
-            "id": "d26a1d76887754db",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "World of Helodaria/Primordials.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Primordials"
-            }
-          },
-          {
-            "id": "49b934b9d79b95ec",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Timeline.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Timeline"
-            }
-          },
-          {
-            "id": "e840f11b0df225eb",
+            "id": "4fcea9326b1559e6",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -92,49 +36,105 @@
             }
           },
           {
-            "id": "63ceb731a9172f47",
+            "id": "d3e62d8917f63164",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World of Helodaria/Red Wizards of Thay.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Red Wizards of Thay"
-            }
-          },
-          {
-            "id": "0c524ea09f852add",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "World of Helodaria/Severa.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Severa"
-            }
-          },
-          {
-            "id": "f7959fe287d59db4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Statblocks/Severa Statblock.md",
+                "file": "Session 999 - The Shadow of War.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Severa Statblock"
+              "title": "Session 999 - The Shadow of War"
             }
           },
           {
-            "id": "b61348b0f370b515",
+            "id": "af038168cc18132a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "World of Helodaria/Desseran.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Desseran"
+            }
+          },
+          {
+            "id": "77b4d7d5f8a869af",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "World of Helodaria/Thayan Orthodoxy.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Thayan Orthodoxy"
+            }
+          },
+          {
+            "id": "86b1403d5eba48e9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "World of Helodaria/Zakuul.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Zakuul"
+            }
+          },
+          {
+            "id": "fdeaa2a156954d8c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "World of Helodaria/Uladar.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Uladar"
+            }
+          },
+          {
+            "id": "4bc58232b1d122cf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "World of Helodaria/King Sirkon.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "King Sirkon"
+            }
+          },
+          {
+            "id": "9dd1aa2fe7064fe4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Fetishes of the Resurgence.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Fetishes of the Resurgence"
+            }
+          },
+          {
+            "id": "ef78878be7537cac",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -146,23 +146,114 @@
               "icon": "lucide-file",
               "title": "Desseran"
             }
-          },
+          }
+        ],
+        "currentTab": 2
+      },
+      {
+        "id": "73ae6739b4d1d516",
+        "type": "tabs",
+        "children": [
           {
-            "id": "9e726b919868867d",
+            "id": "7c179c6cb7ce04e6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "World of Helodaria/Dularen.md",
+                "file": "World of Helodaria/Eranulaid History.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Dularen"
+              "title": "Eranulaid History"
+            }
+          },
+          {
+            "id": "c0b69b0cf72150bb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "World of Helodaria/Red Wizards of Thay.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Red Wizards of Thay"
+            }
+          },
+          {
+            "id": "0cd1a259f961f81f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "World of Helodaria/History of Helodaria.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "History of Helodaria"
+            }
+          },
+          {
+            "id": "515d52a4acec68b1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Timeline.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Timeline"
+            }
+          },
+          {
+            "id": "fb9508880a60902b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "World of Helodaria/Desseran Apostolate.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Desseran Apostolate"
+            }
+          },
+          {
+            "id": "22c64ff20d10b543",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "World of Helodaria/Smudge.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Smudge"
+            }
+          },
+          {
+            "id": "b7799547ba346ef8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "World of Helodaria/Isilme Vanariel.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Isilme Vanariel"
             }
           }
         ],
-        "currentTab": 10
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -181,10 +272,8 @@
             "state": {
               "type": "file-explorer",
               "state": {
-                "sortOrder": "alphabeticalReverse",
-                "autoReveal": false,
-                "showSearch": false,
-                "searchQuery": ""
+                "sortOrder": "alphabetical",
+                "autoReveal": false
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -212,23 +301,26 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "Bookmarks"
             }
           },
           {
-            "id": "788f324251493a42",
+            "id": "955c60e88cede65e",
             "type": "leaf",
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://2014.5e.tools/book.html#xge,2,downtime%20revisited",
-                "title": "Dungeon Master's Tools - Xanathar's Guide to Everything - 5etools",
+                "url": "https://2014.5e.tools/spells.html#fire%20shield_phb",
+                "title": "Fire Shield - 5etools",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "Dungeon Master's Tools - Xanathar's Guide to Everything - 5etools"
+              "title": "Fire Shield - 5etools"
             }
           }
         ],
@@ -236,7 +328,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 558.35546875
+    "width": 562.5,
+    "collapsed": true
   },
   "right": {
     "id": "ea35a9a317969db7",
@@ -245,40 +338,8 @@
       {
         "id": "5ece3774c37e9648",
         "type": "tabs",
+        "dimension": 58.948545861297546,
         "children": [
-          {
-            "id": "b3c79ccde858898a",
-            "type": "leaf",
-            "state": {
-              "type": "backlink",
-              "state": {
-                "file": "Session Notes/Vanguard/Vanguard Arc 6 - The Golden Age.md",
-                "collapseAll": true,
-                "extraContext": false,
-                "sortOrder": "alphabetical",
-                "showSearch": false,
-                "searchQuery": "",
-                "backlinkCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-coming-in",
-              "title": "Backlinks"
-            }
-          },
-          {
-            "id": "e26a69bedfa5e5f1",
-            "type": "leaf",
-            "state": {
-              "type": "outgoing-link",
-              "state": {
-                "file": "Session Notes/Vanguard/Vanguard Arc 6 - The Golden Age.md",
-                "linksCollapsed": false,
-                "unlinkedCollapsed": true
-              },
-              "icon": "links-going-out",
-              "title": "Outgoing links"
-            }
-          },
           {
             "id": "4cb96e6d4287e8a5",
             "type": "leaf",
@@ -294,17 +355,36 @@
             }
           },
           {
-            "id": "f913bfe3e075c876",
+            "id": "b3c79ccde858898a",
             "type": "leaf",
             "state": {
-              "type": "outline",
+              "type": "backlink",
               "state": {
-                "followCursor": false,
+                "file": "World of Helodaria/Desseran.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
                 "showSearch": false,
-                "searchQuery": ""
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
               },
-              "icon": "lucide-list",
-              "title": "Outline"
+              "icon": "links-coming-in",
+              "title": "Backlinks for Desseran"
+            }
+          },
+          {
+            "id": "e26a69bedfa5e5f1",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "World of Helodaria/Desseran.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Desseran"
             }
           },
           {
@@ -314,12 +394,25 @@
               "type": "tag",
               "state": {
                 "sortOrder": "frequency",
-                "useHierarchy": true,
-                "showSearch": false,
-                "searchQuery": ""
+                "useHierarchy": true
               },
               "icon": "lucide-tags",
               "title": "Tags"
+            }
+          },
+          {
+            "id": "f913bfe3e075c876",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "World of Helodaria/Isilme Vanariel.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
             }
           },
           {
@@ -336,12 +429,32 @@
               "title": "All properties"
             }
           }
-        ],
-        "currentTab": 3
+        ]
+      },
+      {
+        "id": "92400877833113eb",
+        "type": "tabs",
+        "dimension": 41.051454138702454,
+        "children": [
+          {
+            "id": "bf82f9f28d38c15b",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Guidelines.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Guidelines"
+            }
+          }
+        ]
       }
     ],
     "direction": "horizontal",
-    "width": 329.25390625
+    "width": 322.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -355,36 +468,38 @@
       "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "788f324251493a42",
+  "active": "b7799547ba346ef8",
   "lastOpenFiles": [
-    "World of Helodaria/Dularen.md",
-    "Red Dagger.md",
-    "Session Notes/Vanguard/Vanguard Campaign Journal.md",
-    "Session Notes/Vanguard/Vanguard Arc 6 - The Golden Age.md",
-    "World of Helodaria/Diredahl.md",
-    "World of Helodaria/Uldronos Council.md",
-    "World of Helodaria/Darius Nubide.md",
-    "World of Helodaria/Trayfort Keep.md",
-    "Attachments/Crowning Wilderness Hexcrawl Player Handout.pdf",
-    "World of Helodaria/Helodarian Calendar.md",
-    "Statblocks/Severa Statblock.md",
-    "World of Helodaria/Severa.md",
-    "Session Notes/Vanguard/Vanguard Arc 7 - Unnamed.md",
-    "Timeline.md",
     "General Notes and Ideas.md",
-    "World of Helodaria/Primordials.md",
-    "World of Helodaria/Primevals.md",
-    "Rosaries of Prayer.md",
-    "Items/Dagger of Venom.md",
-    "Items/Dagger of Acid.md",
-    "World of Helodaria/Red Wizards of Thay.md",
-    "World of Helodaria/Dusk.md",
-    "World of Helodaria/Kanan Einzbern.md",
+    "Session 999 - The Shadow of War.md",
+    "World of Helodaria/Isilme Vanariel.md",
     "Statblocks/Adult White Dragon.md",
-    "Session Notes/Vanguard/Session 91.5 - Hammer to Anvil (Online).md",
-    "Statblocks/Units/(Unit) Trayfort Archers.md",
-    "Session Notes/Vanguard/Session 94 - Into Fire.md",
+    "Sunblight Stronghold.md",
+    "Session Notes/Vanguard/Vanguard Arc 7 - Unnamed.md",
+    "Session Notes/Vanguard/Vanguard Campaign Journal.md",
+    "World of Helodaria/Dularen.md",
+    "World of Helodaria/Desseran.md",
+    "World of Helodaria/Zakuul.md",
+    "World of Helodaria/Thayan Orthodoxy.md",
+    "Attachments/Pasted image 20261225222119.png",
+    "World of Helodaria/Eranulaid History.md",
+    "World of Helodaria/Lolth.md",
+    "World of Helodaria/Smudge.md",
+    "World of Helodaria/King Sirkon.md",
+    "Attachments/Isilme Static with Text.png",
+    "World of Helodaria/Kanan Einzbern.md",
+    "World of Helodaria/Ruina.md",
+    "Session Notes/Vanguard/Vanguard Arc 6 - The Golden Age.md",
+    "Administration and Other Notes/Strongholds and Followers Notes.md",
+    "World of Helodaria/Trayfort Keep.md",
+    "Session 999 - Seasons Turning.md",
+    "Forging Nightfall.md",
+    "World of Helodaria/Lady Leah Luthrand.md",
+    "World of Helodaria/Leah Gashin.md",
+    "Pricing and Crafting.md",
+    "Session Notes/Vanguard/Session 65 - The Sieleran River Trail.md",
     "Sunblight Stronghold Layout.canvas",
+    "Attachments/Crowning Wilderness Hexcrawl Player Handout.pdf",
     "Untitled",
     "Untitled.base",
     "Attachments/Pasted image 20260121094334.png",
@@ -402,8 +517,6 @@
     "Attachments/Pasted image 20261001120503.png",
     "Attachments/Worldographer/Nethendell Valley Export 1 A1.pdf",
     "Attachments/Pasted image 20260730093315.png",
-    "Attachments/Pasted image 20260715152937.png",
-    "Attachments/Rylai Portrait.jpg",
     "Untitled 1.canvas",
     "Ceaseless Arc Planning.canvas",
     "Ceaseless Arc.canvas"

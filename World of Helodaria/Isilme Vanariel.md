@@ -5,7 +5,7 @@ aliases:
   - Isilme
 ---
 >[!infobox|right lp wsm-med]
-> ![[Isilme Portrait.png|300]]
+> ![[Isilme Static with Text.png|300]]
 ># Character Information
 >| | |
 >| - | - |

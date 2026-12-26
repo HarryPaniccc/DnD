@@ -72,9 +72,13 @@ tags:
 - (29th) The group face and defeaet the deathwolf and nosferatu in the [[Crowning Wilderness]], learn the name [[Eltab]], learn more of the [[Runite Man]]s origin, and have the meeting between [[Sirkons Marilith Lieutenant]] meeting and the [[Runite Man]]. They conclude the hunt.
 - (29th) The Vanguard are officially invited to the year's [[Winters Valley Ball]] at the [[Court of Verdicts]]. Rylai has the [[Rosaries of Prayer]]
 - (30th) [[Kanan Einzbern|Kanan]] prepares to return to [[Steinwalde]]
-- (1st) [[Dusk]] meets with [[Darius Nubide]] and starts carousing with Isilme. [[Zakuul]] reads Dusks thoughts throughout the discussion. He learns of [[Dagon]] but he already understood the nature of what he dealt with.
+- (1st) [[Dusk]] meets with [[Darius Nubide]] and starts carousing with Isilme. [[Ophelia the Sylph|Ophelia]] follows them, spying (**Stealth DC 14**). [[Zakuul]] reads Dusks thoughts throughout the discussion. He learns of [[Dagon]] but he already understood the nature of what he dealt with.
 
-
+**Week 11 (Vanadras 5th)**
+- Kanan prepares the [[Sanguine Mercury]] for the forging, and appraises and sells various valuables, forging [[Lady Leah Luthrand]] a set of [[Behir]] jewelry.
+- Dusk and Isilme spend time carousing in [[Dularen]]
+- Rylai begins tutoring [[Minra Vanariel|Minra]] and sends [[Ophelia the Sylph|Ophelia]] to spy on Dusk and Isilme
+- Caede retrieves the armoury of [[Castle Vorciln]] and meets [[Commander Garnir]], recruiting him to the [[Trayfort Keep]] guard force.
 
 
 

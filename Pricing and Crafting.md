@@ -25,7 +25,7 @@ Magical items can be crafted using the components found in the environment or ha
 | **Component**       | **Used In**                             | **Value + Notes**                                                                                                       |
 | ------------------- | --------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | Giant bone          | [[Potion of Fire Giant Strength]], etc. | 750g roughly of crushed giant bone accounts for half the crafting cost of a potion                                      |
-| Behir Pearl         |                                         |                                                                                                                         |
+| Behir Pearl         |                                         | 1000 gp if in good condition. Kanan's was overgrown for 1500 gp                                                         |
 | Wound Crest Flower  | Potion of healing (common)              | one flower pays for 15 Gp of a potion                                                                                   |
 | Griphon Feathers    | [[Potion of Flying]]                    | A griphon feather pays for 100 Gp of the cost, up to three can be used                                                  |
 | Giant fingernail    | Potion of giant strength                | A giant fingernail pays for 250 Gp of the respective potion                                                             |

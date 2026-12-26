@@ -1,5 +1,16 @@
 There are a lot of things that need to be cleared up before I can specify exactly what is happening. [[King Sirkon]] is returning to power now that his new physical form, [[Prince Artorius Sirkon]] has matured and begun to show promise. He needs the [[Heart of the Abyss]] to complete his Son's rise to power so that he might control his son as an avatar of himself.
 
+# [[King Sirkon|Sirkon]] and his Objectives
+
+- Free the Balor trapped in [[Ruina]], see [[Session 999 - The Trial of Silb Heft]]
+- Take control/destory/punish of the Drow of the [[City of the Glass Moon]] because of their loyalty to [[Lolth]]
+	- His chief commanders in this war will be [[Ulrandir Vanariel|Ulrandir]] and [[Zakuul]]. Ulrandir for his hatred of Drow, Zakuul for his hatred of... Drow.
+	- The war accomplishes so much: Ruina weakened, the [[City of the Glass Moon]] destroyed, the church of [[The Raven Queen]] tested.
+- Recover the location of the [[Heart of the Abyss]] and retrieve the heart from the [[Tomb of the God Emperor]]
+- Fuse the heart to [[Prince Artorius Sirkon]] and retake his crown as the [[King Sirkon|Demon King]]
+- Claim command of the [[Red Wizards of Thay]] who still are loyal him
+
+
 
 # Planning Reset
 >[!Simple Questions]
@@ -9,13 +20,13 @@ There are a lot of things that need to be cleared up before I can specify exactl
 >   [[Zakuul]]. Manipulated yet unpredictable, Zakuul is an agent for Sirkon, but not extremely loyal. His vengeance is an easy route to the weakening of Ruina, as well as allowing Sirkon to get to whatever is in the [[City of the Glass Moon]].
 >   [[Ulrandir Vanariel]]. He wants vengeance on the [[Uldronos Council]], and something to do with [[Smudge]].
 
-# Outline
-The consequences of unclosed storylines coalesce as [[Eranulaid]] goes up in flames. War is brewing in every corner. The dark corners of the world are responding to the coming of a messiah that has long been foretold.
+# Outline and planning
+The consequences of unclosed storylines coalesce as [[Eranulaid]] goes up in flames. War is brewing in every corner. The dark corners of the world are responding to the coming of a messiah that has long been foretold. 
 
 - Sirkon needs what's in the city of the glass moon
 - [[King Sirkon|Sirkon]] has used his powers to grant gifts to those that he seeks loyalty from. They understand his power, and accept the positive relationship but know to turn against his will is death
 
-## From [[King Sirkon|Sirkon]]s Perspective
+## [[King Sirkon|Sirkon]]s Perspective
 Sirkon's ultimate goal is to have [[Prince Artorius Sirkon|Arthur Sirkon]] reclaim the [[Heart of the Abyss]] as his Avatar, as Sirkon's ruined form is no longer able to actually use the Heart. He needs a living being of the material plane to do so.
 
 ### The Vorciln threat, why he allowed them to do what they did
@@ -28,23 +39,19 @@ Sirkon needs the current seat of the Raven Queen's power on the continent to be 
 
 He will aid Zakuul in his war with the [[Drow]] of the [[City of the Glass Moon]] and allow Ulrandir to attempt to kill [[General Isaac]] as it only further destabilises Ruina. Unfortunately the construction of the Darius simulacrum is imperfect and it starts to freak the fuck out.
 
+
 ### [[Sirkonos]]
 Demonic powers on the Western side of the [[Nightshade Peaks]] begin to swell under Renslayer's command, and Sirkon needing to keep up appearances and try and figure out what Kanan did with the [[Vessel of Avarice]] decides to use the [[Battalion of the Silver Arrow]] to face them, led by Kanan Einzbern. The final goal of it would be to surround and betray Kanan and the Battalion using the [[Order of the Rose]] and [[Syr Bayle Renslayer|Syr Renslayer]].
+
 
 ### [[Desseran]]
 [[Severa]] is the main antagonistic force Sirkon is aware of. She is not corruptible by the other Thayans that are loyal to her, and she is incredibly resourceful.
 
-But something goes wrong. At some point, a group of adventurers stumble across the tomb of an old Zulkir of Thay which depicts Sirkon and his true nature. The Zulkir, a Lich, is resurrected after consuming the soul of one of the tomb raiders, but the knowledge escapes. The information gets out too soon for Sirkon to act, so he calls upon [[Syr Bayle Renslayer|Syr Renslayer]] to unleash a torrent of death upon Western Desseran to find and destroy the evidence. Being forced to play his hand too quickly, Sirkon steps into a war with the Silver Talon before he wants to.
+But something goes wrong. At some point, a group of adventurers stumble across the tomb of an old Zulkir of Thay which depicts Sirkon and his true nature. The Zulkir, a Lich, is resurrected after consuming the soul of one of the tomb raiders, but the knowledge escapes. The information gets out too soon for Sirkon to act, so he calls upon [[Syr Bayle Renslayer|Syr Renslayer]] to unleash a torrent of death upon Western Desseran to find and destroy the evidence. Being forced to play his hand too quickly, Sirkon steps into a war with the [[Silver Talon]] before he wants to.
 
 
 
 
-## Antagonists and their roles
-- [[King Sirkon|Sirkon]] 
-
-[[King Sirkon|Sirkon]] is behind it all obviously. His objective is to reclaim the [[Heart of the Abyss]] so that [[Prince Artorius Sirkon]] can ascend and act as his material vessel of the abyss and bring around his rule of [[Eranulaid]].
-
-His commanders/generals/lieutenants include: [[Syr Bayle Renslayer]] [[Ulrandir Vanariel]], [[Zakuul]], [[Darius Nubide]]'s simulacrum, [[Sirkons Goristro Lieutenant]], [[Sirkons Marilith Lieutenant]]. There are also three Balors that are under his control that eagerly await the call of the heart of the abyss.
 
 ## Desired Plot Points + Brainstorming
 
@@ -59,6 +66,7 @@ His commanders/generals/lieutenants include: [[Syr Bayle Renslayer]] [[Ulrandir 
 >[!Important]
 >- Escalation needs to occur throughout each section.
 >- This is the [[Vanguard|Vanguard's]] story, no one character's
+
 ## Prologue
 Want to do an adventure where people find a clue to Sirkon and then die, starting the attacks on Desseran.
 
@@ -69,7 +77,7 @@ Sirkon's desire with this move is to weaken Ruina and reclaim something that is 
 
 [[Ulrandir Vanariel]], soon to be executed, has already been saved by Sirkon - a simulacrum placed in his stead. Ulrandir has been promised rule over Ruina once the dust settles, and has been made to assist Zakuul. Ulrandir and Zakuul both share a burning hate for the Drow, so they are glad to work on their distruction.
 
-This causes a terrible alliance to be forged with the goal of the destruction of Ruina and her armies. Ulrandir and his honor guard, [[Demons|Demon]] loyalists to Sirkon, and [[Orcs|Orc]] armies taken by Zakuul assemble in the ruins of an old ruinan stronghold. Their first victim? [[Vasspryg]] will fall.
+This causes a terrible alliance to be forged with the goal of the destruction of Ruina and her armies. Ulrandir and his honor guard, [[Demons|Demon]] loyalists to Sirkon, and [[Orcs|Orc]] armies taken by Zakuul assemble in the ruins of an old ruinan stronghold. Their first victim? [[Vasspryg]] will fall. All the while [[Lolth|Lolthsworn]] drow, those who will not rally under him, are to be eradicated.
 
 ### Events summary
 #### Background

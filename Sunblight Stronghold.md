@@ -10,14 +10,14 @@ A tribe of bugbears often makes their way through the [[Underdark]] to the stron
 
 ## Statblocks List
 - [[Adult White Dragon]]
-- Duergar
-- Duergar Warlord
-- Duergar Stone Guard
+- Duergar - Fodder
+- Duergar Warlords - Majors in the region
+- Duergar Stone Guard - 
 - [[Black Ice Duergar Statblock]]
 - [[Duergar Veteran Statblock|Duergar Veteran]]
 - Rime Wraiths
 - Frost Elemental
-- Remorhzaz
+- Remorhaz
 
 ## Combats
 - Dragon (outside)
@@ -87,5 +87,47 @@ URNS! PUT URNS HERE!
 | 3   |     |
 | 4   |     |
 
+# Antechambers
+> Torchlight burns, alert of intruders. With the wealth within, they can't afford to lose their prize.
+
+### Random Encounter
+
+| 1D4 | Encounter                                       |
+| --- | ----------------------------------------------- |
+| 1   | Duergar Stone Guards x2 and Duergar Soldiers x4 |
+| 2   |                                                 |
+| 3   |                                                 |
+| 4   |                                                 |
+## 1. Courtyard
+The pathway to [[Nalaziegel]] leads to here. A ravine of icy rock leads to an open space that abruptly drops.
+
+- Rickety bridge that spans the crevasse.
+- Ancient, black rivetted doors.
+- Spied on from the guard posting. Alarm if seen. 2/6 chance of being asleep.
+
+**Glyph of Warding**
+- On floor in front of door covered by snow
+- Does not trigger if a Duergar knocks on the doors
+- Casts *Circle of Death*
+
+## 2. Collapsed Battlement
+A ruined battlement has been crushed. Upper floor 20ft. up can be used to squeeze down a ruined hallway into the barracks.
 
 
+## 3. Guard Posting
+Duergar on guard in this stone chamber, watching courtyard through arrow slit.
+
+## 4. Antechamber
+Stairways leading up flanked by braziers. Large doors into the main hallway. Side chambers lead to armoury and guard postings.
+
+**Encounter - Alarm**
+
+
+
+## 5. Main Hall
+
+
+**Encounter - Stone Golems**
+
+
+## 6. Barracks

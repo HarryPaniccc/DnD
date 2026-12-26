@@ -26,9 +26,13 @@
 > | - |
 > **Ice Walk.** More and climb icy surfaces without an ability check, and no difficult terrain from ice or snow.
 > **Legendary Resistances (3/Day).**
+> **Frostwrath**. Once the dragon becomes *bloodied*, or once the dragon uses all three of its *Legendary Resistances*, at the start of its next turn, it casts *Fire Shield* on itself (no action required), gaining resistance to fire damage, and dealing 2d8 cold damage to any creature that hits it with an attack within 5 ft. of the dragon.
+> Additionally, it can use one tail attack in place of a claw attack during its *multiattack*. This attack deals an additional 2d8 cold damage.
+
 
 # Actions
-**Multiattack.** The dragon uses *Frightful Presence*. It then makes one *bite* and two *claw* attacks.
+
+**Multiattack.** The dragon uses *Frightful Presence*. It then makes one *bite* and two *claw* attacks. If the dragon is under the effect of its *Frostwrath* feature, it can make a tail attack in place of one claw attack. This attack deals an additional 2d8 cold damage.
 **Bite.** +11 to hit, 10ft reach, *Hit:* 2d10 + 6 piercing plus 1d8 cold
 **Claw.** +11 to hit, 5ft reach, *Hit:* 2d6 + 6 slashing
 **Tail.** +11 to hit, 15ft reach, *Hit:* 2d8 + 6 bludgeoning 

@@ -42,9 +42,10 @@ I think this should be an arc summary document. Link to arc pages, but have summ
 - Kanan must head the [[Battalion of the Silver Arrow]]
 - Something fishy is happening around [[Rokbaur Castle]] and [[Lord Malgus Kraber]]
 - Kanan owes a favour to [[Odessa]]
-- What happened to the [[Runite Man]]
+- Who did the [[Runite Man]] go with
 - Isilme is following up on the orc attacks on [[Vasspryg]]
 - [[Rylai Sweetsong|Rylai]] is to be Minra's tutor and Gundrei's advisor.
+	- Following the Xanathar's training rules. Minra pays double though. 50gp per week
 
 
 ## Threads to Introduce
@@ -53,8 +54,11 @@ I think this should be an arc summary document. Link to arc pages, but have summ
 
 
 # [[Vanguard Arc 7 - Unnamed|Arc 7: Unnamed]]
-Things begin to take root. The heart beats once again.
+Seeds planted begin to blossom. The heart beats once again, and the [[King Sirkon|Demon King]] finds his crown.
 
+## Sessions
+#### Future Sessions
+- [[Session 999 - The Shadow of War]]
 
 
 

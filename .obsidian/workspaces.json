@@ -38,20 +38,6 @@
                 }
               },
               {
-                "id": "fa341a42ed1449ac",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Session Notes/Vanguard/Session 91.5 - Hammer to Anvil (Online).md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Session 91.5 - Hammer to Anvil (Online)"
-                }
-              },
-              {
                 "id": "85502860378e5ee7",
                 "type": "leaf",
                 "state": {
@@ -156,7 +142,7 @@
                   "type": "markdown",
                   "state": {
                     "file": "World of Helodaria/Desseran.md",
-                    "mode": "source",
+                    "mode": "preview",
                     "source": false
                   },
                   "icon": "lucide-file",
@@ -164,63 +150,35 @@
                 }
               },
               {
-                "id": "cb0a3bb9f91cc8f2",
+                "id": "92b6c2902a83a5a3",
                 "type": "leaf",
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "World of Helodaria/Red Wizards of Thay.md",
+                    "file": "Pricing and Crafting.md",
                     "mode": "source",
                     "source": false
                   },
                   "icon": "lucide-file",
-                  "title": "Red Wizards of Thay"
+                  "title": "Pricing and Crafting"
                 }
               },
               {
-                "id": "9e726b919868867d",
+                "id": "0e140b463231e5f4",
                 "type": "leaf",
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "World of Helodaria/Dularen.md",
+                    "file": "World of Helodaria/Lady Leah Luthrand.md",
                     "mode": "preview",
                     "source": false
                   },
                   "icon": "lucide-file",
-                  "title": "Dularen"
-                }
-              },
-              {
-                "id": "74aed61aea7c8f24",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "World of Helodaria/Dusk.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Dusk"
-                }
-              },
-              {
-                "id": "f2307ac532685f2f",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "World of Helodaria/Kanan Einzbern.md",
-                    "mode": "preview",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Kanan Einzbern"
+                  "title": "Lady Leah Luthrand"
                 }
               }
             ],
-            "currentTab": 9
+            "currentTab": 1
           }
         ],
         "direction": "vertical"
@@ -239,8 +197,10 @@
                 "state": {
                   "type": "file-explorer",
                   "state": {
-                    "sortOrder": "alphabetical",
-                    "autoReveal": false
+                    "sortOrder": "alphabeticalReverse",
+                    "autoReveal": false,
+                    "showSearch": false,
+                    "searchQuery": ""
                   },
                   "icon": "lucide-folder-closed",
                   "title": "Files"
@@ -268,7 +228,10 @@
                 "type": "leaf",
                 "state": {
                   "type": "bookmarks",
-                  "state": {},
+                  "state": {
+                    "showSearch": false,
+                    "searchQuery": ""
+                  },
                   "icon": "lucide-bookmark",
                   "title": "Bookmarks"
                 }
@@ -279,12 +242,12 @@
                 "state": {
                   "type": "webviewer",
                   "state": {
-                    "url": "https://2014.5e.tools/spells.html#true%20seeing_phb",
-                    "title": "True Seeing - 5etools",
+                    "url": "https://2014.5e.tools/items.html#alchemist's%20supplies_phb",
+                    "title": "Alchemist's Supplies - 5etools",
                     "mode": "webview"
                   },
                   "icon": "globe-2",
-                  "title": "True Seeing - 5etools"
+                  "title": "Alchemist's Supplies - 5etools"
                 }
               }
             ],
@@ -292,7 +255,7 @@
           }
         ],
         "direction": "horizontal",
-        "width": 438.5
+        "width": 558.35546875
       },
       "right": {
         "id": "ea35a9a317969db7",
@@ -394,12 +357,11 @@
                 }
               }
             ],
-            "currentTab": 2
+            "currentTab": 3
           }
         ],
         "direction": "horizontal",
-        "width": 353.5,
-        "collapsed": true
+        "width": 329.25390625
       },
       "left-ribbon": {
         "hiddenItems": {
@@ -413,8 +375,8 @@
           "workspaces:Manage workspace layouts": false
         }
       },
-      "active": "f7959fe287d59db4",
-      "mtime": "2026-08-09T18:29:52+02:00"
+      "active": "ae475d42e120be2e",
+      "mtime": "2026-12-25T09:00:56+02:00"
     },
     "Updating Character Notes": {
       "main": {
@@ -1574,6 +1536,20 @@
             "type": "tabs",
             "children": [
               {
+                "id": "26d92740de2926fa",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Session Notes/Vanguard/Vanguard Campaign Journal.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Vanguard Campaign Journal"
+                }
+              },
+              {
                 "id": "4fcea9326b1559e6",
                 "type": "leaf",
                 "state": {
@@ -1588,13 +1564,27 @@
                 }
               },
               {
+                "id": "d3e62d8917f63164",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Session 999 - The Shadow of War.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Session 999 - The Shadow of War"
+                }
+              },
+              {
                 "id": "af038168cc18132a",
                 "type": "leaf",
                 "state": {
                   "type": "markdown",
                   "state": {
                     "file": "World of Helodaria/Desseran.md",
-                    "mode": "source",
+                    "mode": "preview",
                     "source": false
                   },
                   "icon": "lucide-file",
@@ -1622,7 +1612,7 @@
                   "type": "markdown",
                   "state": {
                     "file": "World of Helodaria/Zakuul.md",
-                    "mode": "source",
+                    "mode": "preview",
                     "source": false
                   },
                   "icon": "lucide-file",
@@ -1685,7 +1675,8 @@
                   "title": "Desseran"
                 }
               }
-            ]
+            ],
+            "currentTab": 2
           },
           {
             "id": "73ae6739b4d1d516",
@@ -1774,8 +1765,23 @@
                   "icon": "lucide-file",
                   "title": "Smudge"
                 }
+              },
+              {
+                "id": "b7799547ba346ef8",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "World of Helodaria/Isilme Vanariel.md",
+                    "mode": "preview",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Isilme Vanariel"
+                }
               }
-            ]
+            ],
+            "currentTab": 6
           }
         ],
         "direction": "vertical"
@@ -1837,16 +1843,16 @@
                 "state": {
                   "type": "webviewer",
                   "state": {
-                    "url": "https://2014.5e.tools/index.html",
-                    "title": "5etools",
+                    "url": "https://2014.5e.tools/spells.html#fire%20shield_phb",
+                    "title": "Fire Shield - 5etools",
                     "mode": "webview"
                   },
                   "icon": "globe-2",
-                  "title": "5etools"
+                  "title": "Fire Shield - 5etools"
                 }
               }
             ],
-            "currentTab": 1
+            "currentTab": 3
           }
         ],
         "direction": "horizontal",
@@ -1928,7 +1934,7 @@
                 "state": {
                   "type": "outline",
                   "state": {
-                    "file": "Session Notes/Vanguard/Vanguard Arc 7 - Unnamed.md",
+                    "file": "General Notes and Ideas.md",
                     "followCursor": false,
                     "showSearch": false,
                     "searchQuery": ""
@@ -1951,8 +1957,7 @@
                   "title": "All properties"
                 }
               }
-            ],
-            "currentTab": 4
+            ]
           },
           {
             "id": "92400877833113eb",
@@ -1991,8 +1996,8 @@
           "workspaces:Manage workspace layouts": false
         }
       },
-      "active": "4fcea9326b1559e6",
-      "mtime": "2026-08-03T15:07:41+02:00"
+      "active": "4cb96e6d4287e8a5",
+      "mtime": "2026-12-26T11:14:28+02:00"
     },
     "Updating Deity and World": {
       "main": {
@@ -2783,20 +2788,6 @@
                 }
               },
               {
-                "id": "f8a1b136e54311f8",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Sunblight Stronghold.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Sunblight Stronghold"
-                }
-              },
-              {
                 "id": "db3565e67e5f1553",
                 "type": "leaf",
                 "state": {
@@ -2804,9 +2795,9 @@
                   "state": {
                     "file": "Sunblight Stronghold Layout.canvas",
                     "viewState": {
-                      "x": 39.295797182419705,
-                      "y": -19.929137734577694,
-                      "zoom": -0.09972295975885159
+                      "x": 241.03248045188573,
+                      "y": -27.20006060794942,
+                      "zoom": -0.3976888020833336
                     }
                   },
                   "icon": "lucide-layout-dashboard",
@@ -2898,7 +2889,42 @@
                 }
               }
             ],
-            "currentTab": 6
+            "currentTab": 5
+          },
+          {
+            "id": "34722fd503a998b5",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "f8a1b136e54311f8",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Sunblight Stronghold.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Sunblight Stronghold"
+                }
+              },
+              {
+                "id": "c4f0ef3a907b31b2",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Forging Nightfall.md",
+                    "mode": "preview",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Forging Nightfall"
+                }
+              }
+            ],
+            "currentTab": 1
           }
         ],
         "direction": "vertical"
@@ -2959,20 +2985,20 @@
                 "state": {
                   "type": "webviewer",
                   "state": {
-                    "url": "https://2014.5e.tools/bestiary.html#duergar%20alchemist_oota",
-                    "title": "Duergar Alchemist - 5etools",
+                    "url": "https://2014.5e.tools/items.html#potion%20of%20giant%20strength_dmg",
+                    "title": "Potion of Giant Strength - 5etools",
                     "mode": "webview"
                   },
                   "icon": "globe-2",
-                  "title": "Duergar Alchemist - 5etools"
+                  "title": "Potion of Giant Strength - 5etools"
                 }
               }
-            ]
+            ],
+            "currentTab": 3
           }
         ],
         "direction": "horizontal",
-        "width": 498.5,
-        "collapsed": true
+        "width": 472.2748146057129
       },
       "right": {
         "id": "ea35a9a317969db7",
@@ -3049,13 +3075,12 @@
                 "state": {
                   "type": "outline",
                   "state": {
-                    "file": "World of Helodaria/Dularen.md",
                     "followCursor": false,
                     "showSearch": false,
                     "searchQuery": ""
                   },
                   "icon": "lucide-list",
-                  "title": "Outline of Dularen"
+                  "title": "Outline"
                 }
               },
               {
@@ -3072,7 +3097,8 @@
                   "title": "All properties"
                 }
               }
-            ]
+            ],
+            "currentTab": 4
           },
           {
             "id": "92400877833113eb",
@@ -3151,8 +3177,8 @@
           "workspaces:Manage workspace layouts": false
         }
       },
-      "active": "db3565e67e5f1553",
-      "mtime": "2026-12-20T09:44:32+02:00"
+      "active": "720b841d4cf8e292",
+      "mtime": "2026-12-24T18:04:15+02:00"
     },
     "Eclipse": {
       "main": {
@@ -4241,6 +4267,20 @@
                 }
               },
               {
+                "id": "3d576b89deb8235b",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Session 999 - Seasons Turning.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Session 999 - Seasons Turning"
+                }
+              },
+              {
                 "id": "031bf2d885cd8377",
                 "type": "leaf",
                 "state": {
@@ -4255,6 +4295,20 @@
                 }
               },
               {
+                "id": "43d2e850dcc2b46b",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "World of Helodaria/Trayfort Keep.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Trayfort Keep"
+                }
+              },
+              {
                 "id": "a0013ce8152f7688",
                 "type": "leaf",
                 "state": {
@@ -4266,20 +4320,6 @@
                   },
                   "icon": "lucide-file",
                   "title": "Ruina"
-                }
-              },
-              {
-                "id": "43d2e850dcc2b46b",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "World of Helodaria/Trayfort Keep.md",
-                    "mode": "preview",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Trayfort Keep"
                 }
               },
               {
@@ -4323,9 +4363,37 @@
                   "icon": "lucide-file",
                   "title": "Rosaries of Prayer"
                 }
+              },
+              {
+                "id": "dcb43246e3801a38",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Forging Nightfall.md",
+                    "mode": "preview",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Forging Nightfall"
+                }
+              },
+              {
+                "id": "27f1af9eec070b78",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Items/Anathema.md",
+                    "mode": "preview",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Anathema"
+                }
               }
             ],
-            "currentTab": 1
+            "currentTab": 6
           }
         ],
         "direction": "vertical"
@@ -4402,7 +4470,7 @@
           }
         ],
         "direction": "horizontal",
-        "width": 578.3404083251953
+        "width": 522.625
       },
       "right": {
         "id": "ea35a9a317969db7",
@@ -4480,7 +4548,7 @@
                 "state": {
                   "type": "outline",
                   "state": {
-                    "file": "Session Notes/Vanguard/Vanguard Arc 6 - The Golden Age.md",
+                    "file": "General Notes and Ideas.md",
                     "followCursor": false,
                     "showSearch": false,
                     "searchQuery": ""
@@ -4503,8 +4571,7 @@
                   "title": "All properties"
                 }
               }
-            ],
-            "currentTab": 4
+            ]
           },
           {
             "id": "e50ced349f35b5d1",
@@ -4539,8 +4606,8 @@
           "workspaces:Manage workspace layouts": false
         }
       },
-      "active": "08389105e0321ab7",
-      "mtime": "2026-12-21T14:01:03+02:00"
+      "active": "4cb96e6d4287e8a5",
+      "mtime": "2026-12-25T22:49:16+02:00"
     },
     "Trayfort Strongholds and Followers Mechanics": {
       "main": {
@@ -4812,5 +4879,5 @@
       "mtime": "2026-06-19T09:21:48+02:00"
     }
   },
-  "active": "Original Workspace"
+  "active": "Next Arc Planning"
 }

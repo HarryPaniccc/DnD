@@ -4,16 +4,20 @@ tags:
 ---
 # To do list
 - [x] Continue the campaign
-- [ ] Isilme training stuff
+- [x] Isilme training stuff
+- [ ] Prep next downtime session: List of events to do and specify to players
+- [ ] Map out the [[Sunblight Stronghold]]
+- [ ] Determin the [[Sunblight Clan]] masters: King and his sons
+- [ ] Event list/start a session note for the first session of [[Vanguard Arc 7 - Unnamed]]
 - [ ] Who is joining the tournament and who is being invited
 - [ ] Save the [[Golden Horn Inn]]
-- [ ] Everyone's items
+- [x] Everyone's items
 	- [x] Isilme
 	- [x] Kanan
 	- [x] Rylai
 	- [x] Dusk
 	- [x] Caede
-	- [ ] Silb
+	- [x] Silb
 - [ ] **ANATHEMA**
 - [ ] Update Tevis' activities and allies
 - [ ] Members of the [[Uldronos Council]]
@@ -46,11 +50,12 @@ tags:
 	- [ ] [[Nightshade Peaks]]
 
 ## Maps
-- [ ] Digital maps?
-- [ ] Ruina regional map
+- [x] Digital maps?
+- [ ] Eranulaid drawn map
+- [ ] Ruina hexmap
+- [ ] Desseran hexmap
+- [ ] Sirkonos hexmap
 - [ ] Kyral Regional Map
-- [ ] Desseran Regional Map
-- [ ] Sirkonos
 
 ## New Ideas
 - [ ] Timeline
@@ -72,8 +77,15 @@ tags:
 - [ ] Innkeepers guild on Zitrumea
 
 ## Miniatures
+
+- [ ] Chests x 5
+- [ ] Duergar and Duergar Bosses
+	- [ ] Make the king enlarged?
+- [ ] Stone Golem
+- [ ] Halfdragon something
+- [ ] Remorhaz
 - [ ] Cages x 2
-- [ ] Zombies
+- [ ] Zombies (like doom eternal)
 - [ ] Gnolls
 - [ ] Sewer grate  
 - [ ] Human Knaves

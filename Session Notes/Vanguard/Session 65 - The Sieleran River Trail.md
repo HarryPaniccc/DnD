@@ -111,11 +111,8 @@ The corpse of Syr Lannister, the halfling’s remains are almost entirely dissol
 The Behir’s hide is riddled with various gems and fine materials. The crystal on its back can be identified (DC 17) as a Behir Pearl. If undestroyed it is worth 1000 Gp to the right buyer. Checks will grant various gems from the hide of the behir if properly scoured.
 
 - DC 14: 6 Azurite gems, an opaque, mottled deep blue (10gp each)
-    
 - DC 17: 4 Large Jade shards, a translucent, light green (100gp each)
-    
 - DC 22: A large Blue Spinel has formed just under the right horn, a transparent, deep blue gem (600Gp)
-    
 
   
 
