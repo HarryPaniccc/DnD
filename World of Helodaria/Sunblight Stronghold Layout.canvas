@@ -16,7 +16,7 @@
 		{"id":"582f24ea44a3bdc7","type":"text","text":"Armoury","x":464,"y":-141,"width":122,"height":66,"color":"5"},
 		{"id":"4ac6db3ece166316","type":"text","text":"Locked doors to unexplored","x":586,"y":-141,"width":149,"height":66,"color":"3"},
 		{"id":"a79b8081dad26d38","type":"text","text":"Entrance to crypt","x":538,"y":-291,"width":123,"height":90,"color":"4"},
-		{"id":"a2c0c2f5dcb9378c","type":"file","file":"Sunblight Stronghold.md","x":-848,"y":-275,"width":524,"height":757,"color":"#ffffff"},
+		{"id":"a2c0c2f5dcb9378c","type":"file","file":"World of Helodaria/Sunblight Stronghold.md","x":-848,"y":-275,"width":524,"height":757,"color":"#ffffff"},
 		{"id":"8fafd53370fde962","type":"text","text":"### Arcane Workshop\nBalcony overlooking","x":-99,"y":-451,"width":225,"height":130,"color":"1"},
 		{"id":"35caeb2ff2720e44","type":"text","text":"Necromancer living space","x":-146,"y":-321,"width":202,"height":50,"color":"5"},
 		{"id":"826039394d9d2cf3","type":"text","text":"Antechamber","x":43,"y":-335,"width":84,"height":89,"color":"2"},

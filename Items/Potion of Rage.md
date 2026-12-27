@@ -1,0 +1,1 @@
+Grants the drinker the benefits of rage for 1 hour?

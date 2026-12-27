@@ -32,4 +32,30 @@ The idea is to Pavlov's dog them into the zone. Choose an arc intro song.
 - 
 
 
-# Section
+# [[Isilme Vanariel|Isilme]] and [[Dusk]]'s carousing
+
+- [[Dusk]] invited [[Isilme Vanariel|Isilme]] to the [[Red Dagger]] tavern
+- [[Ophelia the Sylph|Ophelia]] spies on them.
+
+
+
+# Battle of the [[Golden Horn Inn]]
+
+The golden horn is attacked sometime after everyone returns from doing whatever they were in their spare time, during a period in which Caede is in the keep.
+
+
+**ENCOUNTER: Brigand Battle**
+- Human Knave x 3
+- Human Scoundrel x 3
+- Human Trickshot x 4 with [[Flame Arrows|Flame Bolts]]
+- [[Unnamed Mercenary Sorcerer]]
+- [[Minotaur Battlerager]]
+- [[Brigand Master Scoundrel]]
+- Drow Elite Warrior with Drow Magic Weapons | Has a blue dragon trinket
+
+**Background Warfare: Brigand Raiders**
+- [[(Unit) Trayfort Guards|Trayfort Guards]]
+- [[(Unit) Trayfort Archers|Trayfort Archers]]
+vs
+- [[(Unit) Golden Horn Raiders]]
+- [[(Unit) Brigand Archers]]

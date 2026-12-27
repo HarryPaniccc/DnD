@@ -36,9 +36,9 @@ After confronting her past with the help of [[Ophelia the Sylph]], Rylai realise
 - Aidbringers Lute
 - Sapphire Compasse of the Old Orders
 - Elixir of Health
-- Elemental Essence Shard of Fire
-- Ion Stone of Leadership
-- Bracers of Defence
+- [[Elemental Essence Shard (Fire)]]
+- [[Ioun Stone of Leadership]]
+- [[Bracers of Defence]]
 - Boon of Aerondite
 - [[Spear of Damnation]]
 - [[Sylphmade Cloak]]

@@ -1934,7 +1934,7 @@
                 "state": {
                   "type": "outline",
                   "state": {
-                    "file": "General Notes and Ideas.md",
+                    "file": "World of Helodaria/Isilme Vanariel.md",
                     "followCursor": false,
                     "showSearch": false,
                     "searchQuery": ""
@@ -1996,8 +1996,8 @@
           "workspaces:Manage workspace layouts": false
         }
       },
-      "active": "4cb96e6d4287e8a5",
-      "mtime": "2026-12-26T11:14:28+02:00"
+      "active": "b7799547ba346ef8",
+      "mtime": "2026-12-26T14:42:18+02:00"
     },
     "Updating Deity and World": {
       "main": {
@@ -4267,12 +4267,12 @@
                 }
               },
               {
-                "id": "3d576b89deb8235b",
+                "id": "d96a79e1e061a8b3",
                 "type": "leaf",
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Session 999 - Seasons Turning.md",
+                    "file": "Session Notes/Vanguard/Session 999 - Seasons Turning.md",
                     "mode": "source",
                     "source": false
                   },
@@ -4281,17 +4281,31 @@
                 }
               },
               {
-                "id": "031bf2d885cd8377",
+                "id": "d7f76f4a2b4d96d4",
                 "type": "leaf",
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Administration and Other Notes/Strongholds and Followers Notes.md",
+                    "file": "Statblocks/Units/(Unit) Brigand Archers.md",
                     "mode": "source",
                     "source": false
                   },
                   "icon": "lucide-file",
-                  "title": "Strongholds and Followers Notes"
+                  "title": "(Unit) Brigand Archers"
+                }
+              },
+              {
+                "id": "fdac6665520f4736",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Statblocks/Units/(Unit) Golden Horn Raiders.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "(Unit) Golden Horn Raiders"
                 }
               },
               {
@@ -4323,40 +4337,12 @@
                 }
               },
               {
-                "id": "905717c568e27145",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "World of Helodaria/Dularen.md",
-                    "mode": "preview",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Dularen"
-                }
-              },
-              {
-                "id": "bfb0a3384021089a",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "World of Helodaria/Helodarian Calendar.md",
-                    "mode": "preview",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Helodarian Calendar"
-                }
-              },
-              {
                 "id": "535cf5d1fa256b41",
                 "type": "leaf",
                 "state": {
                   "type": "markdown",
                   "state": {
-                    "file": "Rosaries of Prayer.md",
+                    "file": "Items/Rosaries of Prayer.md",
                     "mode": "source",
                     "source": false
                   },
@@ -4391,9 +4377,23 @@
                   "icon": "lucide-file",
                   "title": "Anathema"
                 }
+              },
+              {
+                "id": "beb2bf94ae132e50",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "World of Helodaria/Shard of Primordial Hunger.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Shard of Primordial Hunger"
+                }
               }
             ],
-            "currentTab": 6
+            "currentTab": 10
           }
         ],
         "direction": "vertical"
@@ -4428,7 +4428,7 @@
                   "type": "search",
                   "state": {
                     "query": "",
-                    "matchingCase": true,
+                    "matchingCase": false,
                     "explainSearch": false,
                     "collapseAll": false,
                     "extraContext": false,
@@ -4457,20 +4457,19 @@
                 "state": {
                   "type": "webviewer",
                   "state": {
-                    "url": "https://2014.5e.tools/items.html#necklace%20of%20prayer%20beads_dmg",
-                    "title": "Necklace of Prayer Beads - 5etools",
+                    "url": "https://2014.5e.tools/bestiary.html#drow%20elite%20warrior_mm",
+                    "title": "Drow Elite Warrior - 5etools",
                     "mode": "webview"
                   },
                   "icon": "globe-2",
-                  "title": "Necklace of Prayer Beads - 5etools"
+                  "title": "Drow Elite Warrior - 5etools"
                 }
               }
-            ],
-            "currentTab": 3
+            ]
           }
         ],
         "direction": "horizontal",
-        "width": 522.625
+        "width": 464.6409149169922
       },
       "right": {
         "id": "ea35a9a317969db7",
@@ -4548,7 +4547,7 @@
                 "state": {
                   "type": "outline",
                   "state": {
-                    "file": "General Notes and Ideas.md",
+                    "file": "World of Helodaria/Shard of Primordial Hunger.md",
                     "followCursor": false,
                     "showSearch": false,
                     "searchQuery": ""
@@ -4571,7 +4570,8 @@
                   "title": "All properties"
                 }
               }
-            ]
+            ],
+            "currentTab": 4
           },
           {
             "id": "e50ced349f35b5d1",
@@ -4592,7 +4592,7 @@
           }
         ],
         "direction": "horizontal",
-        "width": 314.9195556640625
+        "width": 341.148681640625
       },
       "left-ribbon": {
         "hiddenItems": {
@@ -4606,8 +4606,8 @@
           "workspaces:Manage workspace layouts": false
         }
       },
-      "active": "4cb96e6d4287e8a5",
-      "mtime": "2026-12-25T22:49:16+02:00"
+      "active": "3b2a6831c271b3d7",
+      "mtime": "2026-12-27T10:19:33+02:00"
     },
     "Trayfort Strongholds and Followers Mechanics": {
       "main": {
@@ -4674,11 +4674,25 @@
                   "type": "markdown",
                   "state": {
                     "file": "Administration and Other Notes/Strongholds and Followers Notes.md",
-                    "mode": "preview",
+                    "mode": "source",
                     "source": false
                   },
                   "icon": "lucide-file",
                   "title": "Strongholds and Followers Notes"
+                }
+              },
+              {
+                "id": "87a65b36b2990021",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Statblocks/Units/(Unit) Trayfort Guards.md",
+                    "mode": "preview",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "(Unit) Trayfort Guards"
                 }
               }
             ]
@@ -4701,7 +4715,9 @@
                   "type": "file-explorer",
                   "state": {
                     "sortOrder": "alphabetical",
-                    "autoReveal": false
+                    "autoReveal": false,
+                    "showSearch": false,
+                    "searchQuery": ""
                   },
                   "icon": "lucide-folder-closed",
                   "title": "Files"
@@ -4748,8 +4764,7 @@
                   "title": "Downtime Revisited - 5etools"
                 }
               }
-            ],
-            "currentTab": 3
+            ]
           }
         ],
         "direction": "horizontal",
@@ -4763,6 +4778,7 @@
           {
             "id": "5ece3774c37e9648",
             "type": "tabs",
+            "dimension": 35.90504451038576,
             "children": [
               {
                 "id": "b3c79ccde858898a",
@@ -4823,7 +4839,7 @@
                     "searchQuery": ""
                   },
                   "icon": "lucide-list",
-                  "title": "Outline of Trayfort Keep"
+                  "title": "Outline"
                 }
               },
               {
@@ -4857,11 +4873,31 @@
               }
             ],
             "currentTab": 3
+          },
+          {
+            "id": "a35158dbb30ed0c4",
+            "type": "tabs",
+            "dimension": 64.09495548961425,
+            "children": [
+              {
+                "id": "6e5320e244948724",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "World of Helodaria/Helodarian Calendar.md",
+                    "mode": "preview",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Helodarian Calendar"
+                }
+              }
+            ]
           }
         ],
         "direction": "horizontal",
-        "width": 353.5,
-        "collapsed": true
+        "width": 353.5
       },
       "left-ribbon": {
         "hiddenItems": {
@@ -4875,9 +4911,9 @@
           "workspaces:Manage workspace layouts": false
         }
       },
-      "active": "4de9ac80279cfb99",
-      "mtime": "2026-06-19T09:21:48+02:00"
+      "active": "cb0a3bb9f91cc8f2",
+      "mtime": "2026-12-26T21:20:56+02:00"
     }
   },
-  "active": "Next Arc Planning"
+  "active": "Trayfort Downtime"
 }

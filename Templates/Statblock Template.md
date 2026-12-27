@@ -1,5 +1,5 @@
 
-> [!infobox|left wm-sm static]
+> [!infobox|left wmed static]
 > # Monster Name
 > *Size Type, Alignment*
 > 

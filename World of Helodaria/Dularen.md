@@ -85,6 +85,7 @@ Outside of the Peddle is a simple, well kept cityscape with many places to dine,
 - The **Bloated Horse Tavern** is a full tavern at all times of the day
 - The **Laughing Deck** is a tavern run by halfling man [[Dick Pemberton]], the establishment contains a collection of tables.
 - **The Hold** is a small castle-like structure in which the [[Ashen Legion]] keeps its warriors, and generals should they visit town.
+- The **[[Red Dagger]] Tavern** is a tavern and bar owned by [[Sabien]] and is in a dark corner of the Blooming Run beneath a cliff which leads to the [[#Silver-Strewn Quarter]]. Here, [[Isilme Vanariel|Isilme]] spent much of her free time.
 
 ## The Warrens
 The Warrens is a district that stretches from the northwest down to the southern entrance of the city.

@@ -20,5 +20,5 @@ aliases:
 > | - |
 > # Traits
 > **Courageous.** Once per battle, this unit can choose to succeed on a morale check it just failed.
-> **Reduced 1.** This unit is undermanned. It starts with a size of 3 on their die.
+
 

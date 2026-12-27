@@ -6,4 +6,3 @@
 > |-|
 >| Does stuff and the stuff can be within table elements so there is good spacing between paragraphs |
 
-

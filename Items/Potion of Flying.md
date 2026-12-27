@@ -1,0 +1,1 @@
+Grants the drinker flying speed equal to walking speed for one hour

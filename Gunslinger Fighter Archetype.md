@@ -5,7 +5,7 @@ tags:
 # Gunslinger Traits
 
 ### Level 3
----
+
 #### Firearm Proficiency
 Starting when you choose this archetype at 3rd level, you gain proficiency with firearms, allowing you to add your proficiency bonus to attacks made with firearms.
 #### Gambit of Preference
@@ -34,7 +34,6 @@ When you take this Caliber, you embody the thrill of the draw and the speed of c
 Scoundrels see the potency of firearms as an excellent way to complement their skills with other weapons. You learn the *Pressure* Gambit, and every time you hit a creature with a melee attack, you may pay one action in reload cost of a firearm that you are holding.
 
 ### Level 7
----
 > Level 7 generally is flavourful, but for now I want to test these features
 > Get the feel of the class
 > An IDENTITY feature
@@ -54,7 +53,7 @@ When you hit a target with a firearm on your turn, you have advantage with melee
 #### Additional Gambit
 You may choose an additional Gambit when you reach 7th level.
 ### Level 10
----
+
 #### How Do You DO That?
 The reloading speed of firearms are significantly reduced for you.
 - When you roll a die to reload a firearm, you may add one to the roll.
@@ -123,7 +122,7 @@ When you make an attack with a firearm and miss, the bullet miraculously ricoche
 If it is absolutely unfeasible for the environment to accommodate a ricocheting bullet, such as when the battle takes place while floating in the Astral Plane and there is no debris flying around, this Gambit does not function.
 
 ### Right Where I Want You
-When a creature targets you with an attack you may, as a reaction, choose to automatically be hit by the attack. In return, you also may draw and automatically hit the attacker with an attack from a firearm. Both you and the attacker still may roll to see if either of you score a critical hit.
+When a creature targets you with an attack you may, as a reaction, choose to automatically be hit by the attack. In return, you also may draw and automatically hit the attacker with an attack from a firearm. Both you and the attacker still may roll to see if either of you score a critical hit. 
 
 ### Try Me
 You use a loaded firearm, you make a threat to a creature that cares for its own life that can understand you. The creature must make a Wisdom (Insight) check against (?). If the creature succeeds the check, until you finish interacting with the creature you have advantage on Intimidation checks against the creature, and it is Frightened of you until you fire the firearm used in this Gambit.

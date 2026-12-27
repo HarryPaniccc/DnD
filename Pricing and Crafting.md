@@ -52,19 +52,19 @@ Calculate based on rarity, amount of uses, half modifier for single-use items, a
 >[!Important]
 >Item VALUE displayed is how much the item is worth, usually selling price. This is a base vlaue, and for calculating costs can be halved
 
-| Name                               | Rarity    | Value (Gp) | Notes or Components                                                                                                               |
+| Name                               | Rarity    | Value (GP) | Notes or Components                                                                                                               |
 | ---------------------------------- | --------- | ---------- | --------------------------------------------------------------------------------------------------------------------------------- |
 | [[+1 Arrows]]                      | Uncommon  | 25 each    | Sane magical item pricing makes this reasonable.                                                                                  |
-| [[Flame Arrows]]                   |           |            |                                                                                                                                   |
 | [[+2 Dragon Scale Leather Armor]]  | Very Rare | 10 000     | Made using the scales of an adult dragon. Other variants are doable. Value of scales is a lot though, so crafting cost is 3000 gp |
 | [[Bag of Holding]]                 | Uncommon  | 400        |                                                                                                                                   |
 | [[Bloodwell Vial]] +1              | Uncommon  | 300        | Bought by Woed for personal use                                                                                                   |
 | [[Boots of Haste]]                 | Rare      | 1500       |                                                                                                                                   |
 | [[Bracers of Defence]]             | Rare      | 1200       | Bought by Woed for 300 Gp                                                                                                         |
 | [[Dagger of Acid]]                 | Rare      | >1500      | Ankheg claw                                                                                                                       |
-| [[Dwarven Plate]]                  | Very Rare | 40000      | Bought by Silb in Mountreach                                                                                                      |
+| [[Dwarven Plate]]                  | Very Rare | 40 000     | Bought by Silb in Mountreach                                                                                                      |
 | [[Elemental Gem]]                  | Uncommon  | 300        |                                                                                                                                   |
 | [[Elven Chain Shirt]]              | Rare      | 1100       |                                                                                                                                   |
+| [[Flame Arrows]]                   |           |            |                                                                                                                                   |
 | [[Frost Brand]] Greatsword         | Very Rare | 11500      | Woed's shop                                                                                                                       |
 | [[Handy Haversack]]                | Rare      | 550        |                                                                                                                                   |
 | [[Hat of Disguise]]                | Uncommon  | 275        |                                                                                                                                   |
@@ -74,12 +74,13 @@ Calculate based on rarity, amount of uses, half modifier for single-use items, a
 | [[Potion of Fire Giant Strength]]  | Rare      | 1500       |                                                                                                                                   |
 | [[Potion of Flying]]               | Very Rare | 1200       | Made with griphon feathers                                                                                                        |
 | [[Potion of Frost Giant Strength]] | Rare      | 1100       |                                                                                                                                   |
+| [[Potion of Invulnerability]]      | Rare      | 500 - 750  |                                                                                                                                   |
 | [[Potion of Rage]]                 | Very Rare | 3100       | Can make with ground up horn of red dragon or smth                                                                                |
+| [[Potion of Supreme Healing]]      | Very Rare | 2000       |                                                                                                                                   |
 | [[Potion of Vampiric Sense]]       |           |            | Made with the eyes of a [[Vampire]]                                                                                               |
 | [[Ring of Fire Resistance]]        | Rare      | 5300       |                                                                                                                                   |
 | [[Ring of Protection +1]]          | Rare      | 3000       | [[Mithral]] or [[Adamantine]] up to a third of the craft value                                                                    |
 | [[Ring of Psychic Resistance]]     | Rare      | 4200       |                                                                                                                                   |
-| [[Scrying Eye]]                    | Rare      | 3300       | User can cast Scry once per day for free DC 15                                                                                    |
+| [[Scrying Eye]]                    | Rare      | 3300       | User can cast Scry once per day for free with DC 15                                                                               |
 | Upgrade to [[Leviathan Axe]]       | Very Rare | 2500       |                                                                                                                                   |
 | Upgrade to [[Leviathan Axe]] 2     | Legendary | 6000       |                                                                                                                                   |
-

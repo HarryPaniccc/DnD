@@ -1,11 +1,11 @@
 {
-  "collapse-filter": false,
+  "collapse-filter": true,
   "search": "-path:Statblocks -path:Templates  ",
   "showTags": false,
   "showAttachments": true,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": false,
+  "collapse-color-groups": true,
   "colorGroups": [
     {
       "query": "tag:#Core  ",
@@ -66,7 +66,7 @@
   ],
   "collapse-display": false,
   "showArrow": false,
-  "textFadeMultiplier": -0.8,
+  "textFadeMultiplier": -1.9,
   "nodeSizeMultiplier": 2.24308494136626,
   "lineSizeMultiplier": 0.993229166666667,
   "collapse-forces": false,
@@ -74,6 +74,6 @@
   "repelStrength": 20,
   "linkStrength": 1,
   "linkDistance": 345,
-  "scale": 0.02515456731231111,
+  "scale": 0.024016760930634956,
   "close": true
 }

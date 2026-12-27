@@ -15,6 +15,7 @@ Trayfort Keep is the home of the [[Vanguard]] located in the [[Ruina]], in the O
 - 2 Cooks
 - 6 Servants
 - 10 Archers
+- 11 Guards (soon to be 25 with the additions of the eight from the [[Battalion of the Silver Arrow]] and the new recruits)
 
 ### Treasury:
 > This section contains the list of all expenses that the keep undergoes per month.
@@ -31,11 +32,12 @@ Skye is managing the treasury
 | TOTAL            |            |                   | 396 gp/month                |
 
 
-
 # [[Strongholds and Followers Notes|Strongholds and Followers]] mechanics
+Trayfort is a **Keep** cut and dry. 
+
 ## Allies
 ### Carpenter's Shop (1st Level)
-With a carpenter's shop, the following are decreased by 10% per level of the carpenter's shop: cost and time of upgrading your stronghold, and cost to build and upkeep siege engines.
+With a carpenter's shop, the following are decreased by 10% per level of the carpenter's shop: time of upgrading your stronghold, and cost to build and upkeep siege engines.
 
 ### Captain's Barracks (1st Level)
 Barracks temporarily upgrade the experience level of some number of units by one: Green units become Regular, etc. The barracks can upgrade a number of units equal to its level. Upgraded units are chosen at the start of a battle.
