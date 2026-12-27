@@ -166,7 +166,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 10
       }
     ],
     "direction": "vertical"
@@ -320,7 +320,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Session Notes/Vanguard/Session 999 - Seasons Turning.md",
+                "file": "World of Helodaria/Shard of Primordial Hunger.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -379,9 +379,11 @@
       "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "d96a79e1e061a8b3",
+  "active": "beb2bf94ae132e50",
   "lastOpenFiles": [
+    "Statblocks/Minotaur Battlerager.md",
     "World of Helodaria/Shard of Primordial Hunger.md",
+    "World of Helodaria/Vanguard.md",
     "Session Notes/Vanguard/Session 999 - Seasons Turning.md",
     "Pricing and Crafting.md",
     "World of Helodaria/Sunblight Stronghold.md",
@@ -391,7 +393,6 @@
     "World of Helodaria/Trayfort Keep.md",
     "Statblocks/Units/(Unit) Trayfort Guards.md",
     "Statblocks/Units/(Unit) Trayfort Archers.md",
-    "Statblocks/Minotaur Battlerager.md",
     "Items/Flame Arrows.md",
     "Statblocks/Brigand Master Scoundrel.md",
     "Statblocks/Unnamed Mercenary Sorcerer.md",
@@ -406,7 +407,6 @@
     "Items/Rosaries of Prayer.md",
     "Forging Nightfall.md",
     "World of Helodaria/Helodarian Calendar.md",
-    "World of Helodaria/Ruina.md",
     "Magic Items.base",
     "Attachments/Pasted image 20261225222119.png",
     "Attachments/Isilme Static with Text.png",

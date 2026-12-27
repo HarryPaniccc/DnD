@@ -26,6 +26,7 @@
 > **Reckless Attack**: You know how this works
 > **Brutal Critical:** Add an additiona l die when determining damage for critical hits with a weapon attack.
 > **Great Weapon Master.** Take -5 to hit on Berserker Greataxe attacks and deal +10 damage.
+> **Savage Attacker.** When making melee weapon attacks roll damage twice and use either total.
 
 ### Actions
 **Multiattack.** Make two greataxe attacks or one Gore and one Greataxe attack
