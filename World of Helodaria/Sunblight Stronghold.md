@@ -12,7 +12,7 @@ A tribe of bugbears often makes their way through the [[Underdark]] to the stron
 - [[Adult White Dragon]]
 - Duergar - Fodder
 - Duergar Warlords - Majors in the region
-- Duergar Stone Guard - 
+- Duergar Stone Guard - Better fodder 
 - [[Black Ice Duergar Statblock]]
 - [[Duergar Veteran Statblock|Duergar Veteran]]
 - Rime Wraiths
@@ -92,12 +92,12 @@ URNS! PUT URNS HERE!
 
 ### Random Encounter
 
-| 1D4 | Encounter                                       |
-| --- | ----------------------------------------------- |
-| 1   | Duergar Stone Guards x2 and Duergar Soldiers x4 |
-| 2   |                                                 |
-| 3   |                                                 |
-| 4   |                                                 |
+| 1D4 | Encounter                                           |
+| --- | --------------------------------------------------- |
+| 1   | Lone Duergar                                        |
+| 2   |                                                     |
+| 3   | Duergar Stone Guards x2 and Duergar Soldiers x4<br> |
+| 4   |                                                     |
 ## 1. Courtyard
 The pathway to [[Nalaziegel]] leads to here. A ravine of icy rock leads to an open space that abruptly drops.
 
@@ -108,7 +108,7 @@ The pathway to [[Nalaziegel]] leads to here. A ravine of icy rock leads to an op
 **Glyph of Warding**
 - On floor in front of door covered by snow
 - Does not trigger if a Duergar knocks on the doors
-- Casts *Circle of Death*
+- Casts *Circle of Death* DC using [[Unnamed Sunblight Necromancer]]'s DC
 
 ## 2. Collapsed Battlement
 A ruined battlement has been crushed. Upper floor 20ft. up can be used to squeeze down a ruined hallway into the barracks.

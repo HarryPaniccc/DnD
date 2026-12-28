@@ -4274,7 +4274,10 @@
                   "state": {
                     "file": "Session Notes/Vanguard/Session 999 - Seasons Turning.md",
                     "mode": "source",
-                    "source": false
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
                   },
                   "icon": "lucide-file",
                   "title": "Session 999 - Seasons Turning"
@@ -4386,14 +4389,17 @@
                   "state": {
                     "file": "World of Helodaria/Shard of Primordial Hunger.md",
                     "mode": "source",
-                    "source": false
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
                   },
                   "icon": "lucide-file",
                   "title": "Shard of Primordial Hunger"
                 }
               }
             ],
-            "currentTab": 10
+            "currentTab": 2
           }
         ],
         "direction": "vertical"
@@ -4547,7 +4553,7 @@
                 "state": {
                   "type": "outline",
                   "state": {
-                    "file": "World of Helodaria/Shard of Primordial Hunger.md",
+                    "file": "Session Notes/Vanguard/Session 999 - Seasons Turning.md",
                     "followCursor": false,
                     "showSearch": false,
                     "searchQuery": ""
@@ -4606,8 +4612,8 @@
           "workspaces:Manage workspace layouts": false
         }
       },
-      "active": "3b2a6831c271b3d7",
-      "mtime": "2026-12-27T10:19:33+02:00"
+      "active": "d96a79e1e061a8b3",
+      "mtime": "2026-12-27T14:05:22+02:00"
     },
     "Trayfort Strongholds and Followers Mechanics": {
       "main": {
@@ -4915,5 +4921,5 @@
       "mtime": "2026-12-26T21:20:56+02:00"
     }
   },
-  "active": "Trayfort Downtime"
+  "active": "Caede Downtime"
 }
