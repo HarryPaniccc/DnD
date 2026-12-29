@@ -57,12 +57,12 @@
             }
           },
           {
-            "id": "d7f76f4a2b4d96d4",
+            "id": "81f392db9c96075a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Statblocks/Units/(Unit) Brigand Archers.md",
+                "file": "Golden Horn Inn.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -70,24 +70,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "(Unit) Brigand Archers"
-            }
-          },
-          {
-            "id": "fdac6665520f4736",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Statblocks/Units/(Unit) Golden Horn Raiders.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "(Unit) Golden Horn Raiders"
+              "title": "Golden Horn Inn"
             }
           },
           {
@@ -132,7 +115,10 @@
               "state": {
                 "file": "Items/Rosaries of Prayer.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Rosaries of Prayer"
@@ -146,7 +132,10 @@
               "state": {
                 "file": "Forging Nightfall.md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Forging Nightfall"
@@ -160,7 +149,10 @@
               "state": {
                 "file": "Items/Anathema.md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Anathema"
@@ -201,30 +193,7 @@
             }
           }
         ],
-        "currentTab": 11
-      },
-      {
-        "id": "947d6b392489e29e",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "afc06a00939d3280",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Bordin Flintsteel.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Bordin Flintsteel"
-            }
-          }
-        ]
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -310,7 +279,7 @@
       {
         "id": "5ece3774c37e9648",
         "type": "tabs",
-        "dimension": 62.31454005934718,
+        "dimension": 56.84121621621622,
         "children": [
           {
             "id": "4cb96e6d4287e8a5",
@@ -379,7 +348,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "World of Helodaria/Dularen.md",
+                "file": "Golden Horn Inn.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -406,12 +375,12 @@
         "currentTab": 4
       },
       {
-        "id": "e50ced349f35b5d1",
+        "id": "401c832de3660025",
         "type": "tabs",
-        "dimension": 37.68545994065282,
+        "dimension": 43.15878378378378,
         "children": [
           {
-            "id": "7b4e304455864412",
+            "id": "673ff41a268661b8",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -438,36 +407,36 @@
       "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "feda662ce90546da",
+  "active": "81f392db9c96075a",
   "lastOpenFiles": [
+    "Golden Horn Inn.md",
+    "World of Helodaria/Dularen.md",
+    "Session Notes/Vanguard/Session 999 - Seasons Turning.md",
+    "World of Helodaria/Trayfort Keep.md",
+    "Statblocks/Units/(Unit) Trayfort Archers.md",
+    "(Unit) Gundrei Outriders.md",
+    "Statblocks/Units/(Unit) Brigand Raiders.md",
+    "Statblocks/Units/(Unit) Trayfort Guards.md",
+    "Statblocks/Units/(Unit) Brigand Archers.md",
+    "World of Helodaria/Persephone Adamos.md",
+    "World of Helodaria/Shard of Primordial Hunger.md",
+    "Items/Anathema.md",
+    "Forging Nightfall.md",
+    "Items/Rosaries of Prayer.md",
+    "Administration and Other Notes/Strongholds and Followers Notes.md",
+    "Templates/Unit Template.md",
+    "Dead Beat Bar and Fight Club.md",
     "Bordin Flintsteel.md",
     "Templates/Settlement.md",
-    "World of Helodaria/Dularen.md",
     "Virtue Venere.md",
     "Tilda Myre.md",
     "World of Helodaria/Isilme Vanariel.md",
     "World of Helodaria/Ruina.md",
-    "World of Helodaria/Trayfort Keep.md",
-    "Statblocks/Units/(Unit) Golden Horn Raiders.md",
-    "Statblocks/Units/(Unit) Brigand Archers.md",
-    "Session Notes/Vanguard/Session 999 - Seasons Turning.md",
     "Kaldur Fellwinter.md",
     "World of Helodaria/Sunblight Stronghold Layout.canvas",
     "World of Helodaria/Sunblight Stronghold.md",
     "World of Helodaria/Caede.md",
     "Attachments/Pasted image 20261228230931.png",
-    "World of Helodaria/Sunblight Clan.md",
-    "Statblocks/Minotaur Battlerager.md",
-    "World of Helodaria/Helodaria.md",
-    "Session Notes/Vanguard/Vanguard Campaign Journal.md",
-    "Guidelines.md",
-    "World of Helodaria/Ulfric Straven.md",
-    "Forging Nightfall.md",
-    "Items/Black Ice Half Plate.md",
-    "Statblocks/Black Ice Duergar Statblock.md",
-    "Statblocks/Adult White Dragon.md",
-    "World of Helodaria/Duergar.md",
-    "World of Helodaria/Nalaziegel.md",
     "Magic Items.base",
     "Attachments/Pasted image 20261225222119.png",
     "Attachments/Isilme Static with Text.png",

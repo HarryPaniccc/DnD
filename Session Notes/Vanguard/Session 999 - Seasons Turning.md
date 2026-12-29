@@ -50,9 +50,10 @@ The process is as follows (per character):
 3. Roll 1d10 (complication die) to see if complications arise
 
 
+
 # Battle of the [[Golden Horn Inn]]
 
-The golden horn is attacked sometime after everyone returns from doing whatever they were in their spare time, during a period in which Caede is in the keep.
+The [[Golden Horn Inn]] is attacked sometime after everyone returns from doing whatever they were in their spare time, during a period in which Caede is in the keep.
 
 
 **ENCOUNTER: Brigand Battle**
@@ -67,8 +68,9 @@ The golden horn is attacked sometime after everyone returns from doing whatever 
 **Background Warfare: Brigand Raiders**
 - [[(Unit) Trayfort Guards|Trayfort Guards]]
 - [[(Unit) Trayfort Archers|Trayfort Archers]]
+- and later [[(Unit) Gundrei Outriders]]
 vs
-- [[(Unit) Golden Horn Raiders]]
+- [[(Unit) Brigand Raiders]]
 - [[(Unit) Brigand Archers]]
 
 

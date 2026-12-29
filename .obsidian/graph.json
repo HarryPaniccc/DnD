@@ -1,5 +1,5 @@
 {
-  "collapse-filter": true,
+  "collapse-filter": false,
   "search": "-path:Statblocks -path:Templates  ",
   "showTags": false,
   "showAttachments": true,
@@ -66,14 +66,14 @@
   ],
   "collapse-display": false,
   "showArrow": false,
-  "textFadeMultiplier": -1.9,
-  "nodeSizeMultiplier": 2.24308494136626,
-  "lineSizeMultiplier": 0.993229166666667,
+  "textFadeMultiplier": -1.3,
+  "nodeSizeMultiplier": 1.33486894360604,
+  "lineSizeMultiplier": 0.356314535345512,
   "collapse-forces": false,
-  "centerStrength": 0.306553819444444,
-  "repelStrength": 20,
+  "centerStrength": 0.266991943719505,
+  "repelStrength": 12.7940111084279,
   "linkStrength": 1,
-  "linkDistance": 345,
-  "scale": 0.015631736269848144,
+  "linkDistance": 70,
+  "scale": 0.06906355889465843,
   "close": true
 }

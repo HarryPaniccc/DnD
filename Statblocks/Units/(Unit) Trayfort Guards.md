@@ -5,7 +5,7 @@ aliases:
 
 > [!infobox|left wm-sm static]
 > # TAYFORT GUARDS
-> ### (*human regular medium infantry*)
+> ### human regular heavy infantry
 >  | |
 >  | - |
 > Cost: 172

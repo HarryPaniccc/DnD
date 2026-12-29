@@ -31,7 +31,8 @@ The Outer-City fields is the name of the region south of the city. The richest o
 - Gilda is a human smith. Simple outlook on life, no need to name her smithy. Northern European and higher pitched.
 - [[Albanny Halonoth]] is the innkeeper for the **dripping barrel**. He is basically BJ Hunnicut from MASH.
 - [[Dick Pemberton]] is a short black haired halfling man who runs the Laughing Deck. A slimy, greedy bastard who will do little to earn what he gets and everything to keep it.
-- [[Gilligan Eiselcrest]] is an illegal necromancer human man who owns the Dead Beat bar and fighting ring. He is a prominent buyer from [[The Devil's Hand]] as he need corpses and materials for his games.
+- [[Gilligan Eiselcrest]] is an illegal necromancer human man who owns the [[Dead Beat Bar and Fight Club]] bar and fighting ring. He is a prominent buyer from [[The Devil's Hand]] as he need corpses and materials for his games.
+- [[Reben]] is a dwarf that runs the [[Dead Beat Bar and Fight Club]]
 - [[Hesmas]] is a minotaur that offers his strength to Gilligan as a live force of defense. He has a Pylean Accent, and doesn't leave the bar much because of the stereotypes of his race
 - [[Ivar Wittlewood]] is a human past his prime with greying hair often tied into a braid. He owns the **Parting Log**, and is the father of [[Skoldr Wittlewood]].
 - [[Skoldr Wittlewood]] is a human in his late 20s with dark hair often cut short. He has strong hands and arms, and is quite burly. He is the carpenter of [[Trayfort Keep]].
@@ -53,7 +54,7 @@ The Outer-City fields is the name of the region south of the city. The richest o
 ### Locations
 - [[Castle Gundrei]] is a large structure surrounded by a fortified wall that is well manned with the [[Gundrei Family]]'s personal guard. The path to the wall separates a vineyard and an orchard, facing towards the grounds has the orchard on one’s right. It is within an hour's ride from the city.
 - [[Trayfort Keep]] is the home to the [[Vanguard]], some 9 miles south of Dularen proper (3ish hour normal travel on road). 
-- [[Golden Horn Inn]] is a holdfasted inn some 20 minutes ride from Trayfort. It is visible and in the same hex.
+- [[Golden Horn Inn]] is a holdfasted inn some 20 minutes ride from Trayfort. It is visible and in the same hex as Trayfort.
 
 
 ## Silver-Strewn Quarter
@@ -70,14 +71,18 @@ Notable interior features include well-kept gardens, rich houses and, interestin
 ## Adulation District
 The Adulation District is the district devoted solely to worship of the Gods, their temples taking up a large portion of the space in this district. There are temples devoted to [[Tyr]], the [[Bahamut]], [[Corellon]] and [[Moradin]], but the largest structures in the area are the greater of the temples: The [[Grave Nest]], the [[Dularen Heart-Kiln]], and the [[Spire of Radiance]]. Being an area of great holy value, there are [[Lawbearers]] that patrol the streets, vigilantly ensuring that the peace of worship is undisturbed.
 
+
 ### Locations
 - The [[Grave Nest]] is both a graveyard and a place of worship to the followers of the Raven Queen. The area is approximately 75 hectares surrounded by well kept metal and stone fences and gates, the main gate about double the size of the smaller ones. There are a total of 5 temple-structures within the Nest, the largest of which acting as a central worshiping location. The location is dotted with trees and a great variance in grave sizes and level of affluence. There are stone benches, small shrines and pathways throughout the entire area.
 - The [[Spire of Radiance]] is an incredibly tall, prism-like structure that is a temple dedicated to [[Lathander]], the Lord of Radiance. Its height penetrates the skyline of Dularen, easily being the tallest structure in the city. Its base is a sturdy, light grey stone structure with stained glass windows of light, warm colours.
 - The Great [[Dularen Heart-Kiln]] is a wide based structure with banners depicting Moradin flowing around it in the wind. Decorated with elements of deep red and gold. There is a mighty forge at the center of this temple in the lower levels, but it pales in comparison to its sister in Mountreach. Nevertheless weapons and armour adorn the walls, as well as the great anvil in the center of the communal room being used to forge weapons and crafts ceremoniously. It is a spiritual place of dwarvish and communal strength. One of three Heart-Kilns in Eranulaid.
 - 
 
+
 ## Blooming Run
 The Blooming Run takes up the most amount of space of the districts. It houses the center of trade, the majority of the guard force of the city, and many of the lower-middle to high-middle class citizens of Dularen. Much of the trade that passes through Dularen is done in this district, specifically in the Peddle.
+
+
 ### Locations
 **The Peddle** is a permanent, large-scale marketplace on the northern side of the Bloom. Here, one can find pretty much anything that can be sold legally (and sometimes, the other stuff too). Locations in the Peddle include:
 
@@ -99,4 +104,4 @@ Outside of the Peddle is a simple, well kept cityscape with many places to dine,
 ## The Warrens
 The Warrens is a district that stretches from the northwest down to the southern entrance of the city.
 
-- The **Dead Beat** is a small bar owned by human man Giligan Eiselcrest and often run by dwarf man Reben. The place is a front to a fighting ring where Giligan runs many kinds of shows. Inside is a small bar but a door to the back room leads down a very long flight of stairs, maybe 20m underground, to the main event room, a fighting pit surrounded by tables that is lowered to the ground about 1m. There is a substantially larger bar in the corner and many people come down here for the spectacle of the undead battles. The events include brawls and battles against undead. Monetary rules are simple, enter and win: and you double your money, but the minimum is agreed by all parties involved. No spells, magic items are allowed but Gilligan doesn't want everyone to be buried in many tons of street. He has the Minotaur Hesmas as the main muscle of the establishment, but there are two ogre zombies, one with a maul the other holding a cannon.
+- The [[Dead Beat Bar and Fight Club]] is a small bar owned by human man Giligan Eiselcrest and often run by dwarf man [[Reben]]. It's a place where you can go to fight undead and watch fights vs undead.
