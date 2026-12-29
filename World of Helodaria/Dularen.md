@@ -21,7 +21,6 @@ The Outer-City fields is the name of the region south of the city. The richest o
 # Notable Characters
 
 - [[Alfred Gundrei]], citylord of Dularen with [[Zitrumea|Zitrumean]] heritage
-- [[Veylan Glovir]], human cleric of [[The Raven Queen]] at the [[Grave Nest]]
 - [[Persephone Adamos]] is a beautiful [[Pyleas|Pylean]] woman and member of the [[Uldronos Council]]
 - [[Ulrandir Vanariel]], disgraced high elf member of the [[Uldronos Council]]
 - [[Brindor Shieldwall]] Dwarf Forge Cleric at the Heart-Kiln. Copper Skin, bald, full white beard that is a bit burnt. Strong Spoken deeper hoarse voice with slight scottish accent
@@ -37,7 +36,17 @@ The Outer-City fields is the name of the region south of the city. The richest o
 - [[Ivar Wittlewood]] is a human past his prime with greying hair often tied into a braid. He owns the **Parting Log**, and is the father of [[Skoldr Wittlewood]].
 - [[Skoldr Wittlewood]] is a human in his late 20s with dark hair often cut short. He has strong hands and arms, and is quite burly. He is the carpenter of [[Trayfort Keep]].
 - [[Eduleth Hallowleaf]] is a half elf soldier and a captain of the [[Ashen Legion]] contingent in Dularen.
-- [[Arbiter Elend Mindfire]] works for [[Persephone Adamos]] as her steward and friend
+- [[Arbiter Elend Mindfire]] works for [[Persephone Adamos]] as her steward and friend of Persephone.
+
+## Other Characters
+> Roaming characters who might not go to any specific area or be of significant importance
+
+- [[Kaldur Fellwinter]], human mercenary and once a guard to [[House Vanariel]]. Knows [[Isilme Vanariel|Isilme]] and she knows him. Light of skin with brown hair and cool eyes. Fighter
+- [[Tilda Myre]], halfling woman and one of the coinmasters of the [[Platinum Scale]]. Slim with orange hair and a thing for good boots and fancy tops.
+- [[Virtue Venere]], half elf sorcerer who can be found hanging around the [[#Blooming Run]]. Light hair and green eyes. Around level 6.
+- [[Bordin Flintsteel]], dwarf blacksmith working in the Peddle. His bald spot is such that his beard looks like it goes all the way around.
+
+
 
 # Locations
 ## Outer-City Fields

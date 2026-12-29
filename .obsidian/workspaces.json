@@ -2746,34 +2746,6 @@
                 }
               },
               {
-                "id": "2d8b02946de1be74",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "World of Helodaria/Dularen.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Dularen"
-                }
-              },
-              {
-                "id": "4859a2c24bd1b882",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "World of Helodaria/Trayfort Keep.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Trayfort Keep"
-                }
-              },
-              {
                 "id": "85104b17518aa359",
                 "type": "leaf",
                 "state": {
@@ -2781,10 +2753,30 @@
                   "state": {
                     "file": "World of Helodaria/Ulfric Straven.md",
                     "mode": "source",
-                    "source": false
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
                   },
                   "icon": "lucide-file",
                   "title": "Ulfric Straven"
+                }
+              },
+              {
+                "id": "f8a1b136e54311f8",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "World of Helodaria/Sunblight Stronghold.md",
+                    "mode": "preview",
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
+                  },
+                  "icon": "lucide-file",
+                  "title": "Sunblight Stronghold"
                 }
               },
               {
@@ -2793,11 +2785,11 @@
                 "state": {
                   "type": "canvas",
                   "state": {
-                    "file": "Sunblight Stronghold Layout.canvas",
+                    "file": "World of Helodaria/Sunblight Stronghold Layout.canvas",
                     "viewState": {
-                      "x": 241.03248045188573,
-                      "y": -27.20006060794942,
-                      "zoom": -0.3976888020833336
+                      "x": 271.7086520055633,
+                      "y": -193.0819738536002,
+                      "zoom": -0.03927664747129711
                     }
                   },
                   "icon": "lucide-layout-dashboard",
@@ -2812,7 +2804,10 @@
                   "state": {
                     "file": "World of Helodaria/Sunblight Clan.md",
                     "mode": "source",
-                    "source": false
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
                   },
                   "icon": "lucide-file",
                   "title": "Sunblight Clan"
@@ -2826,7 +2821,10 @@
                   "state": {
                     "file": "Statblocks/Adult White Dragon.md",
                     "mode": "preview",
-                    "source": false
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
                   },
                   "icon": "lucide-file",
                   "title": "Adult White Dragon"
@@ -2839,8 +2837,11 @@
                   "type": "markdown",
                   "state": {
                     "file": "Statblocks/Black Ice Duergar Statblock.md",
-                    "mode": "source",
-                    "source": false
+                    "mode": "preview",
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
                   },
                   "icon": "lucide-file",
                   "title": "Black Ice Duergar Statblock"
@@ -2854,24 +2855,13 @@
                   "state": {
                     "file": "Items/Black Ice Half Plate.md",
                     "mode": "preview",
-                    "source": false
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
                   },
                   "icon": "lucide-file",
                   "title": "Black Ice Half Plate"
-                }
-              },
-              {
-                "id": "6746e34dcebf8cc0",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Duergar.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Duergar"
                 }
               },
               {
@@ -2882,49 +2872,17 @@
                   "state": {
                     "file": "World of Helodaria/Dularen.md",
                     "mode": "preview",
-                    "source": false
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
                   },
                   "icon": "lucide-file",
                   "title": "Dularen"
                 }
               }
             ],
-            "currentTab": 5
-          },
-          {
-            "id": "34722fd503a998b5",
-            "type": "tabs",
-            "children": [
-              {
-                "id": "f8a1b136e54311f8",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Sunblight Stronghold.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Sunblight Stronghold"
-                }
-              },
-              {
-                "id": "c4f0ef3a907b31b2",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "Forging Nightfall.md",
-                    "mode": "preview",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Forging Nightfall"
-                }
-              }
-            ],
-            "currentTab": 1
+            "currentTab": 4
           }
         ],
         "direction": "vertical"
@@ -2985,12 +2943,12 @@
                 "state": {
                   "type": "webviewer",
                   "state": {
-                    "url": "https://2014.5e.tools/items.html#potion%20of%20giant%20strength_dmg",
-                    "title": "Potion of Giant Strength - 5etools",
+                    "url": "https://2014.5e.tools/classes.html#paladin_phb,state:ishideoutline=b1",
+                    "title": "Paladin - 5etools",
                     "mode": "webview"
                   },
                   "icon": "globe-2",
-                  "title": "Potion of Giant Strength - 5etools"
+                  "title": "Paladin - 5etools"
                 }
               }
             ],
@@ -2998,7 +2956,7 @@
           }
         ],
         "direction": "horizontal",
-        "width": 472.2748146057129
+        "width": 466.35255432128906
       },
       "right": {
         "id": "ea35a9a317969db7",
@@ -3075,6 +3033,7 @@
                 "state": {
                   "type": "outline",
                   "state": {
+                    "file": "World of Helodaria/Sunblight Stronghold Layout.canvas",
                     "followCursor": false,
                     "showSearch": false,
                     "searchQuery": ""
@@ -3113,7 +3072,10 @@
                   "state": {
                     "file": "Guidelines.md",
                     "mode": "source",
-                    "source": false
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
                   },
                   "icon": "lucide-file",
                   "title": "Guidelines"
@@ -3127,24 +3089,13 @@
                   "state": {
                     "file": "Session Notes/Vanguard/Vanguard Campaign Journal.md",
                     "mode": "source",
-                    "source": false
+                    "source": false,
+                    "backlinks": null,
+                    "propertiesDisplay": null,
+                    "inlineTitle": null
                   },
                   "icon": "lucide-file",
                   "title": "Vanguard Campaign Journal"
-                }
-              },
-              {
-                "id": "7564bc8b83f56f6a",
-                "type": "leaf",
-                "state": {
-                  "type": "markdown",
-                  "state": {
-                    "file": "World of Helodaria/Helodaria.md",
-                    "mode": "source",
-                    "source": false
-                  },
-                  "icon": "lucide-file",
-                  "title": "Helodaria"
                 }
               },
               {
@@ -3158,12 +3109,11 @@
                 }
               }
             ],
-            "currentTab": 3
+            "currentTab": 2
           }
         ],
         "direction": "horizontal",
-        "width": 332.5,
-        "collapsed": true
+        "width": 402.172607421875
       },
       "left-ribbon": {
         "hiddenItems": {
@@ -3177,8 +3127,8 @@
           "workspaces:Manage workspace layouts": false
         }
       },
-      "active": "720b841d4cf8e292",
-      "mtime": "2026-12-24T18:04:15+02:00"
+      "active": "db3565e67e5f1553",
+      "mtime": "2026-12-29T16:54:00+02:00"
     },
     "Eclipse": {
       "main": {
@@ -4921,5 +4871,5 @@
       "mtime": "2026-12-26T21:20:56+02:00"
     }
   },
-  "active": "Caede Downtime"
+  "active": "Trayfort Downtime"
 }

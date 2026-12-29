@@ -29,7 +29,6 @@ The idea is to Pavlov's dog them into the zone. Choose an arc intro song.
 - Moment to moment downtime things
 - Revelry for Isilme and Dusk
 - Prep for dragon hunt?
-- 
 
 
 # [[Isilme Vanariel|Isilme]] and [[Dusk]]'s carousing
@@ -37,6 +36,18 @@ The idea is to Pavlov's dog them into the zone. Choose an arc intro song.
 - [[Dusk]] invited [[Isilme Vanariel|Isilme]] to the [[Red Dagger]] tavern
 - [[Ophelia the Sylph|Ophelia]] spies on them.
 
+**CAROUSING RULES**
+Carousing requires 10 GP, 50 GP or 250 GP for lower, middle and upper class carousing. The characters make a Charisma (Persuasion) check at the end of the week to see if they gain a new contact or attract a new follower.
+- **Lower class** contacts can be criminals, labourers, mercenaries or the town guard.
+- **Middle class** contacts can be guild members, spellcasters, town officials and others who would visit well-kept establishments.
+- **Upper class** contacts are nobles and their personal servants.
+
+Once a contact has helped a character, the character needs to carouse again to gain their good graces.
+
+The process is as follows (per character):
+1. Spend the gold pieces necessary for the week, then roll a Charisma (Persuasion) Check
+2. Determine contacts gained and roll on followers chart
+3. Roll 1d10 (complication die) to see if complications arise
 
 
 # Battle of the [[Golden Horn Inn]]
@@ -59,3 +70,6 @@ The golden horn is attacked sometime after everyone returns from doing whatever 
 vs
 - [[(Unit) Golden Horn Raiders]]
 - [[(Unit) Brigand Archers]]
+
+
+# Rumours in Steinwalde
