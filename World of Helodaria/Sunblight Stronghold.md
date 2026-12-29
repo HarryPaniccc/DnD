@@ -87,7 +87,8 @@ URNS! PUT URNS HERE!
 | 3   |     |
 | 4   |     |
 
-# Antechambers
+
+# Area 1: Forward Keep
 > Torchlight burns, alert of intruders. With the wealth within, they can't afford to lose their prize.
 
 ### Random Encounter
@@ -98,36 +99,83 @@ URNS! PUT URNS HERE!
 | 2   |                                                     |
 | 3   | Duergar Stone Guards x2 and Duergar Soldiers x4<br> |
 | 4   |                                                     |
-## 1. Courtyard
-The pathway to [[Nalaziegel]] leads to here. A ravine of icy rock leads to an open space that abruptly drops.
+### 1. Courtyard
+The pathway to [[Nalaziegel]] leads to here. A ravine of icy rock leads to an open space that abruptly drops to **TODO subterranean area**
 
-- Rickety bridge that spans the crevasse.
+- Rickety bridge that spans the crevasse. Three creatures crossing at once cause it to collapse.
 - Ancient, black rivetted doors.
 - Spied on from the guard posting. Alarm if seen. 2/6 chance of being asleep.
 
 **Glyph of Warding**
-- On floor in front of door covered by snow
-- Does not trigger if a Duergar knocks on the doors
-- Casts *Circle of Death* DC using [[Unnamed Sunblight Necromancer]]'s DC
+- On floor in front of door covered by snow. Perception 22 to spot.
+- Does not trigger if a Duergar is with them, dead or alive.
+- Explodes for 5d8 acid damage DEX save using [[Unnamed Sunblight Necromancer]]'s DC
 
-## 2. Collapsed Battlement
-A ruined battlement has been crushed. Upper floor 20ft. up can be used to squeeze down a ruined hallway into the barracks.
+### 2. Antechamber Hallway
+Torches illuminate a high ceiling and hallways stretching on both sides and ahead. A Duergar Warlord and 4 Stone Guards are in here to respond to **alarm** from area 3.
+- **Portcullises** can be closed from outside of the room.
+- Stairs lead to higher level
 
+### 3. Guard Posting
+2 Duergar on guard in this stone chamber, watching courtyard through arrow slit. 2/6 chance of being asleep. Crossbow attacks through arrow slit (one way hole).
 
-## 3. Guard Posting
-Duergar on guard in this stone chamber, watching courtyard through arrow slit.
-
-## 4. Antechamber
-Stairways leading up flanked by braziers. Large doors into the main hallway. Side chambers lead to armoury and guard postings.
-
-**Encounter - Alarm**
-
+### 4. Lavatory
+Closed door leads to room with one candle and a bucket.
 
 
-## 5. Main Hall
 
 
-**Encounter - Stone Golems**
+
+### 5. Collapsed Battlement
+A ruined battlement has been crushed. Upper floor 20ft. up can be used to squeeze into the ground floor to a ruined hallway into the barracks.
+- DC 14 Strength (Athletics) to deftly squeeze through the collapsed ruin. Failing by 5 or more causes shifting of the rocks to deal 2d6 bludgeoning damage to them.
+- Small creatures only need to succeed on the check to move through, and have advantage.
 
 
-## 6. Barracks
+
+
+### 6. Barracks
+Braziers warm the room and bathe it in warm light. Fatty meat drips over the fire in the corner of the room. 
+
+
+
+### 7. Commonroom
+Table for eating and chairs for relaxing. Kegs of 
+
+
+
+### 8. Armoury
+Racks of Duergar shortswords and armours used to arm the front guard. More are behind.
+
+### 9. Cryptdoor
+
+
+![[Pasted image 20261228230931.png]]
+BUGBEAR COMMANDERS LOOK LIKE THIS GUY
+### 10. Mourning Chamber
+
+### 11. Killing Hall
+2 Stone Golems stand vigil
+
+
+
+### 13. SOMETHING ROAMING HERE...
+
+
+### 14. Spiral Staircase Dead End Trap
+**Reverse Gravity Trap**.
+
+
+### 15. Ancient Treasury
+
+**Secret Door**.
+
+
+### 16. Gamesroom
+
+
+
+### 17. Switchback Hallway
+
+
+# Area 2: Black Ice Caverns

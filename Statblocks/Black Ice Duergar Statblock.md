@@ -1,5 +1,5 @@
 
-> [!infobox|left wm-sm static]
+> [!infobox|left wmed static]
 > # Black Ice Duergar
 > *Medium Humanoid (Dwarf), Lawful Evil*
 > 

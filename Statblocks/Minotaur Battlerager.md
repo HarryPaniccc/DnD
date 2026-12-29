@@ -16,7 +16,7 @@
 > | **CON** | 18 | +4  | +7 | **CHA** | 9  | -1  | -1  |
 > **Skills** Perception +11
 > **Resistances** weapon damage while raging
-> **Gear** 2x adamantine tipped horns, Berserker Greataxe
+> **Gear** 2x adamantine tipped horns, [[Berserker Greataxe]]
 > **Senses** blindsight 60 ft.,
 > **Languages** Greek and Syrillic
 > **CR** 9 | Proficiency +4

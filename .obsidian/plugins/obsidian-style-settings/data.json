@@ -41,7 +41,7 @@
   "blue-topaz-theme@@callout-style-settings": "admonition-bg-color-same",
   "blue-topaz-theme@@full-width-callout": false,
   "blue-topaz-theme@@admonition-bg-color-same": false,
-  "ITS@@accent-color": false,
+  "ITS@@accent-color": true,
   "ITS@@slrvb-b": false,
   "ITS@@slrvb-g": false,
   "ITS@@s-d": false,
@@ -95,5 +95,5 @@
   "ITS@@check-color": true,
   "ITS@@check-text": false,
   "ITS@@tag-text": false,
-  "ITS@@select": "pathfinder-remaster"
+  "ITS@@select": "none"
 }
