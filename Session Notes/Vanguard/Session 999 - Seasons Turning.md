@@ -26,9 +26,11 @@ The idea is to Pavlov's dog them into the zone. Choose an arc intro song.
 
 
 ### Todo list
-- Moment to moment downtime things
-- Revelry for Isilme and Dusk
-- Prep for dragon hunt?
+- [ ] Moment to moment downtime things
+- [ ] Revelry for Isilme and Dusk
+- [ ] Prep for dragon hunt?
+- [ ] Name of the owner of the [[Golden Horn Inn]]
+- [ ] 
 
 
 # [[Isilme Vanariel|Isilme]] and [[Dusk]]'s carousing
@@ -50,10 +52,18 @@ The process is as follows (per character):
 3. Roll 1d10 (complication die) to see if complications arise
 
 
+# [[Commander Garnir]] and Filling out the Trayfort Guard
+
+
+
+
 
 # Battle of the [[Golden Horn Inn]]
 
 The [[Golden Horn Inn]] is attacked sometime after everyone returns from doing whatever they were in their spare time, during a period in which Caede is in the keep.
+
+[[Ulfric Straven]] will notice flames coming from the inn and rally the guard to mount a defence. An alarm bell rings as he runs through the keep.
+> "My lords! The Golden Horn is under attack. By my count, at least thirty men and some kind of beast."
 
 
 **ENCOUNTER: Brigand Battle**
@@ -61,8 +71,8 @@ The [[Golden Horn Inn]] is attacked sometime after everyone returns from doing w
 - Human Scoundrel x 3
 - Human Trickshot x 4 with [[Flame Arrows|Flame Bolts]]
 - [[Unnamed Mercenary Sorcerer]]
-- [[Minotaur Battlerager]]
-- [[Brigand Master Scoundrel]]
+- [[Minotaur Battlerager]] | Named Samuel
+- [[Brigand Master Scoundrel]] | Human named
 - Drow Elite Warrior with Drow Magic Weapons | Has a blue dragon trinket
 
 **Background Warfare: Brigand Raiders**
@@ -72,6 +82,17 @@ The [[Golden Horn Inn]] is attacked sometime after everyone returns from doing w
 vs
 - [[(Unit) Brigand Raiders]]
 - [[(Unit) Brigand Archers]]
+
+**LOOT**
+- [[Ring of Protection +2]] worn by the Sorcerer
+- [[Drow +2 Studded Leather Armour]] and [[Drow +2 Shortsword]] from the drow
+- 2 adamantine tipped hornts (100 GP each) and a [[Berserker Greataxe]] from the minotaur
+- 2 flintlock pistols, a vial of Wyvern Poison from the Master Scoundrel
+- 2 x [[Flame Arrows]] per body in the form of bolts from the felled trickshots
+
+
+**STRANGE TIDINGS**
+
 
 
 # Rumours in Steinwalde

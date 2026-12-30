@@ -16,7 +16,7 @@
 > | **CON** | 12 |  +1 | +8 | **CHA** | 19  | +4  | +11  |
 > **Skills** Perception +6, Stealth +9
 > **Resistances** weapon damage
-> **Gear** Ring of Protection +2
+> **Gear** [[Ring of Protection +2]], [[Staff of the War Mage +1]]
 > **Senses** blindsight 60 ft.,
 > **Languages** Common, Elvish
 > **CR** 13, Proficiency +5
@@ -33,7 +33,7 @@
 > - Can perform somatic components when wielding a shield and weapon in both hands.
 > - Opportunity attack to cast a spell. (single target, action cast time)
 
-### Spellcasting
+### Spellcasting | DC 17, + 9 to hit
 **Cantrips:** *Frostbite* (CON Save 3d6 cold damage, disadvantage on weapon attacks) 
 
 **1st Level (4 Slots)**: *Magic Missile*, *Shield*, *Chaos Bolt*

@@ -193,7 +193,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -257,12 +257,12 @@
             "state": {
               "type": "webviewer",
               "state": {
-                "url": "https://2014.5e.tools/book.html#xge,2,resolution,1",
-                "title": "Dungeon Master's Tools - Xanathar's Guide to Everything - 5etools",
+                "url": "https://2014.5e.tools/bestiary.html#aarakocra_mm",
+                "title": "Aarakocra - 5etools",
                 "mode": "webview"
               },
               "icon": "globe-2",
-              "title": "Dungeon Master's Tools - Xanathar's Guide to Everything - 5etools"
+              "title": "Aarakocra - 5etools"
             }
           }
         ],
@@ -348,7 +348,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Golden Horn Inn.md",
+                "file": "Session Notes/Vanguard/Session 999 - Seasons Turning.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -407,11 +407,15 @@
       "workspaces:Manage workspace layouts": false
     }
   },
-  "active": "81f392db9c96075a",
+  "active": "d96a79e1e061a8b3",
   "lastOpenFiles": [
+    "Berserker Greataxe.md",
+    "Session Notes/Vanguard/Session 999 - Seasons Turning.md",
+    "Statblocks/Brigand Master Scoundrel.md",
+    "Statblocks/Minotaur Battlerager.md",
+    "Statblocks/Unnamed Mercenary Sorcerer.md",
     "Golden Horn Inn.md",
     "World of Helodaria/Dularen.md",
-    "Session Notes/Vanguard/Session 999 - Seasons Turning.md",
     "World of Helodaria/Trayfort Keep.md",
     "Statblocks/Units/(Unit) Trayfort Archers.md",
     "(Unit) Gundrei Outriders.md",
@@ -431,11 +435,7 @@
     "Virtue Venere.md",
     "Tilda Myre.md",
     "World of Helodaria/Isilme Vanariel.md",
-    "World of Helodaria/Ruina.md",
-    "Kaldur Fellwinter.md",
     "World of Helodaria/Sunblight Stronghold Layout.canvas",
-    "World of Helodaria/Sunblight Stronghold.md",
-    "World of Helodaria/Caede.md",
     "Attachments/Pasted image 20261228230931.png",
     "Magic Items.base",
     "Attachments/Pasted image 20261225222119.png",
