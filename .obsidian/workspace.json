@@ -32,7 +32,10 @@
               "state": {
                 "file": "Session Notes/Vanguard/Vanguard Arc 6 - The Golden Age.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "pinned": true,
               "icon": "lucide-file",
@@ -45,7 +48,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Session Notes/Vanguard/Session 999 - Seasons Turning.md",
+                "file": "Session Notes/Vanguard/Session 97 - Seasons Turning.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -53,7 +56,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Session 999 - Seasons Turning"
+              "title": "Session 97 - Seasons Turning"
             }
           },
           {
@@ -270,7 +273,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 499.2843780517578
+    "width": 500.03749084472656
   },
   "right": {
     "id": "ea35a9a317969db7",
@@ -348,7 +351,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Session Notes/Vanguard/Session 999 - Seasons Turning.md",
+                "file": "Session Notes/Vanguard/Session 97 - Seasons Turning.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -409,32 +412,32 @@
   },
   "active": "d96a79e1e061a8b3",
   "lastOpenFiles": [
-    "Berserker Greataxe.md",
-    "Session Notes/Vanguard/Session 999 - Seasons Turning.md",
-    "Statblocks/Brigand Master Scoundrel.md",
-    "Statblocks/Minotaur Battlerager.md",
-    "Statblocks/Unnamed Mercenary Sorcerer.md",
+    "Session Notes/Vanguard/Vanguard Arc 6 - The Golden Age.md",
+    "Session Notes/Vanguard/Session 97 - Seasons Turning.md",
     "Golden Horn Inn.md",
+    "World of Helodaria/Minra Vanariel.md",
+    "Aphelios Vanariel.md",
+    "Serana Vanariel.md",
+    "World of Helodaria/House Vanariel.md",
+    "World of Helodaria/Sehanine.md",
+    "Leylas Vanariel.md",
+    "Session Notes/Vanguard/Session 96 - Continuing the Search.md",
+    "World of Helodaria/Helodarian Calendar.md",
     "World of Helodaria/Dularen.md",
-    "World of Helodaria/Trayfort Keep.md",
-    "Statblocks/Units/(Unit) Trayfort Archers.md",
-    "(Unit) Gundrei Outriders.md",
-    "Statblocks/Units/(Unit) Brigand Raiders.md",
-    "Statblocks/Units/(Unit) Trayfort Guards.md",
-    "Statblocks/Units/(Unit) Brigand Archers.md",
-    "World of Helodaria/Persephone Adamos.md",
-    "World of Helodaria/Shard of Primordial Hunger.md",
-    "Items/Anathema.md",
-    "Forging Nightfall.md",
-    "Items/Rosaries of Prayer.md",
-    "Administration and Other Notes/Strongholds and Followers Notes.md",
-    "Templates/Unit Template.md",
-    "Dead Beat Bar and Fight Club.md",
-    "Bordin Flintsteel.md",
-    "Templates/Settlement.md",
-    "Virtue Venere.md",
-    "Tilda Myre.md",
+    "World of Helodaria/Silver Talon.md",
     "World of Helodaria/Isilme Vanariel.md",
+    "World of Helodaria/Ruina.md",
+    "Session Notes/Vanguard/Vanguard Campaign Journal.md",
+    "Session Notes/Vanguard/Vanguard Arc 7 - Unnamed.md",
+    "Session Notes/Vanguard/Session 999 - The Shadow of War.md",
+    "Ruina Hexmap Notes.md",
+    "World of Helodaria/Eranulaid History.md",
+    "World of Helodaria/History of Helodaria.md",
+    "Timeline.md",
+    "World of Helodaria/Desseran Apostolate.md",
+    "World of Helodaria/Smudge.md",
+    "World of Helodaria/Desseran.md",
+    "Templates/Session Template.md",
     "World of Helodaria/Sunblight Stronghold Layout.canvas",
     "Attachments/Pasted image 20261228230931.png",
     "Magic Items.base",

@@ -70,11 +70,11 @@ In the years after the defeat of the [[Vorciln]] and the sealing of [[Athelstan]
 - [[Session 999 - Tournament of Trayfort Hold]] 
 - [[Session 999 - The Trial of Silb Heft]] - Silb solo
 - [[Session 999 - Dragon Hunting]]
-- [[Session 999 - Seasons Turning]]
 
 
 #### Past Sessions
 
+- [[Session 97 - Seasons Turning]]
 - [[Session 96 - Continuing the Search]]
 - [[Session 95 - The Wilderness Becons]]
 - [[Session 94 - Into Fire]] - Kanan Solo

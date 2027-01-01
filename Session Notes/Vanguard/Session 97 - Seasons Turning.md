@@ -1,5 +1,5 @@
-**Previous Session:**
-**Subsequent Session:**
+**Previous Session:** [[Session 96 - Continuing the Search]]
+**Subsequent Session:** 
 
 ## Post Mortem
 
@@ -9,16 +9,15 @@
 
 ## Recap
 **Much has happened** these past months, too much to tell now, but here is what is most important.
-- Last session these things happened
-- This is important because
-- And then this
+- Having concluded their search for the [[Runite Man]] deep in the [[Crowning Wilderness]] to the North of Ruina, the Vanguard returned home to [[Trayfort Keep]] with but a vision: A woman with six blades and black hair meeting their quarry and the two of them departing magically
+- After returning home, Dusk and Rylai had a confrontation involving trust and who was deserving of it
+- Now, as they begin to endure the harshest weeks of the Ruinan winter and await the [[Winters Valley Ball]] and [[Winter’s Valley Festival]] held in Ruina each year, they say goodbye to [[Kanan Einzbern|Kanan]] as he returns to [[Steinwalde]] to continue his pilgimmage, and [[Caede]] over the next few days, teleports to reclaim the armour and weapons of the armoury of the [[Vorciln Castle]], to be used for arming their own guard.
+- 
 
 ### Opening Monologue
-The idea is to Pavlov's dog them into the zone. Choose an arc intro song.
-
-> The surrounds you find yourself in are old. Older than you, maybe older than I. But one things for certain, you are not the first to come through here recently.
+> The home you find yourself staying in is warm and your own. Strong stone walls and good timber interiors, warmed by fireplaces that are kept maintained by your keep's staff and guarded by the soldiers you are slowly training. One thing is for certain though, the winter outside rages as hard as is common in this land of frozen blood.
 > 
-> The day is the nth of *month*, 813, and you are (bleeding/dying/chilling/eating).
+> The day is the 4th of *Vanadras*, 813 post fall, and you go about your days continuing your tasks during this downtime in your keep.
 
 
 # Planning
@@ -26,17 +25,22 @@ The idea is to Pavlov's dog them into the zone. Choose an arc intro song.
 
 
 ### Todo list
-- [ ] Moment to moment downtime things
+- [x] Moment to moment downtime things
 - [ ] Revelry for Isilme and Dusk
 - [ ] Prep for dragon hunt?
 - [ ] Name of the owner of the [[Golden Horn Inn]]
-- [ ] 
+
+# General Goings On
+- [[Dusk]] wakes up and swears there is an invisible blue dragonborn in the corner of her room. A phantom pain
+- [[Ophelia the Sylph|Ophelia]] follows Dusk and Isilme on their Carousing Spree
 
 
-# [[Isilme Vanariel|Isilme]] and [[Dusk]]'s carousing
+# [[Isilme Vanariel|Isilme]] and [[Dusk]]'s carousing | 4 Vanadras - 11 Vanadras
 
 - [[Dusk]] invited [[Isilme Vanariel|Isilme]] to the [[Red Dagger]] tavern
-- [[Ophelia the Sylph|Ophelia]] spies on them.
+- [[Ophelia the Sylph|Ophelia]] spies on them *invisible* with a DC 14 stealth roll.
+
+
 
 **CAROUSING RULES**
 Carousing requires 10 GP, 50 GP or 250 GP for lower, middle and upper class carousing. The characters make a Charisma (Persuasion) check at the end of the week to see if they gain a new contact or attract a new follower.
@@ -49,10 +53,22 @@ Once a contact has helped a character, the character needs to carouse again to g
 The process is as follows (per character):
 1. Spend the gold pieces necessary for the week, then roll a Charisma (Persuasion) Check
 2. Determine contacts gained and roll on followers chart
-3. Roll 1d10 (complication die) to see if complications arise
+3. Roll 1d10 (complication die) to see if complications arise. Complications arise on a 10.
 
 
-# [[Commander Garnir]] and Filling out the Trayfort Guard
+
+
+# [[Commander Garnir]] and Filling out the Trayfort Guard | Vanadras 4th - 11th
+
+
+
+
+# Tutoring [[Minra Vanariel]]
+
+
+
+
+# Gundrei's Advisor
 
 
 

@@ -2,6 +2,8 @@
 tags:
   - Lore
 ---
+- [[Ruina Hexmap Notes]]
+---
 Ruina is a young republic on the continent of [[Eranulaid]]. It was founded around 200 PF.
 
 A young and prosperous republic, forged with the combined efforts of patrons hailing from across Helodaria, the diversity of the Ruinan Republic is accentuated by the ambitions of the [[Uldronos Council]], its ruling table of leaders from across the material plane. The Republic is situated atop the long forgotten remnants of a war that took place during the beginning of the Fall, its artefacts and history beginning to make themselves known only in recent years.
@@ -20,6 +22,8 @@ As Ruinan society grew and family roots and attachments to the realm took hold, 
 ### Founding of [[Uldronos Council]]
 The council seats were hereditary, and in case an heir would not be found, the next of kin within the noble house would take the seat upon their death. Over time, the council adapted its membership, and adopted a few new seats as larger factions grew to power. The non-hereditary seats include the Arch Mage of the [[Imperial Arcanists]] and the [[High Paladin of Tyr]] at the temple of the Pantheons.
 
+
+
 # Geography
 The Republic is on the Eastern Shores of the northmost continent of [[Eranulaid]]. To the north are the [[Maghlas Mountains]], just north past the [[Shard Foothills]]. To the west sits the [[Mungandr Lake]] which leads to the ocean. At the centre of the Republic sits the [[Amberloch]], connected via the [[Eithval River]] to the [[Oakrot Woods]]. The [[Dularen Plains]] makes up the core of the Republic's territory. The [[Ashen Peaks]] form a barrier between the plains and [[Ralengrad]]. At the centre of the republic sits the [[Cresting Peaks]].
 
@@ -36,8 +40,12 @@ The center of the Republic, the Dularen Plains is a region of great prosperity f
 - [[Midvale]]. A town built due to the crossing of the [[Platinum Highroad]] and the [[Eithval River]] 
 - [[Malibrook]]. A somewhat medium sized town of vessel construction. Built due to the volcanically enforced wood providing a valuable construction material.
 - [[Dularen]]. An incredibly large working class city of opportunity, whether above board or not. The city is largely at the centre of control of the republic, and every major faction has a hold here.  
-- The [[Wyrm Hole]] was, in ancient times, a nest for a large collection of dragons. In modern times, it used to house a powerful adult dragon that was slain by the Ashen Legion. Now the Wyrm Hole is a mining city of perpetual work, exporting everything from iron to copper to even some mithril.
 - The [[Eithval River]] splits the plains in two.
+
+### Something Valley
+The region south of the Dularen Plains that contains the wyrm hold and leads to the southern baronies
+
+- The [[Wyrm Hole]] was, in ancient times, a nest for a large collection of dragons. In modern times, it used to house a powerful adult dragon that was slain by the Ashen Legion. Now the Wyrm Hole is a mining city of perpetual work, exporting everything from iron to copper to even some mithril.
 
 ### The [[Oakrot Woods]]
 The Oakrot is a huge swamp off the shores of the [[Amberloch]]. The area is known for natural life cycling and an expedient cycle of life and death, the animals and plants thriving off of rot.

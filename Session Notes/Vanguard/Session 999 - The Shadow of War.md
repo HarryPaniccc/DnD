@@ -5,7 +5,7 @@
 
 
 ## Introduction
-> So we will find our dreams fade in time, and in time our dreams leave us blind. By moonlight and starlight those shadows led me astray. Take comfort in darkness, and hide away from the light
+> So we will find our dreams fade in time, and in time our dreams leave us blind. Take comfort in darkness, and hide away from the light
 
 ## Recap
 **Much has happened** these past months, too much to tell now, but here is what is most important.
@@ -23,5 +23,8 @@ The idea is to Pavlov's dog them into the zone. Choose an arc intro song.
 
 # Planning
 ### Todo list
+- [ ] What has everyone been up to?
+- [ ] State of the world
+- [ ] Attack on 
 
 # Section
